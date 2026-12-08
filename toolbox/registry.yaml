@@ -1,0 +1,110 @@
+version: "1.1"
+toolbox_name: "Calgary O&G AI Visual Toolbox"
+aesthetic_theme:
+  inspiration: "Macross Plus (Myung/Sharon) x Ghost in the Shell 2: Innocence"
+  palette:
+    steel_bg: "#0b0f14"
+    amber_ot: "#f59e0b"
+    cyan_it: "#22d3ee"
+    slate_text: "#e2e8f0"
+
+tools:
+  - id: "threejs"
+    name: "Three.js (WebGL / 3D)"
+    category: "3D & Spatial"
+    reference_url: "https://threejs.org/"
+    availability: "Standalone HTML / Browser (paired with Chrome DevTools plugin)"
+    best_for: >
+      Interactive 3D compressor skid digital twins, optical-diode (Purdue 3.5)
+      spatial walkthroughs, and 3D Alberta ST102 / pipeline topology maps.
+    output_format: "Interactive HTML / WebGL"
+
+  - id: "chrome_devtools"
+    name: "Chrome DevTools (Plugin)"
+    category: "3D & Spatial"
+    reference_url: "plugin://antigravity-plugins-official/plugin/chrome-devtools-plugin"
+    availability: "Installed locally (no sign-in required)"
+    best_for: >
+      Live Chrome automation, WebGL/Three.js console debugging, visual screenshot
+      capture, and Core Web Vitals profiling of standalone dashboards.
+    output_format: "Live Browser / Screenshots / Traces"
+
+  - id: "canva"
+    name: "Canva (Plugin)"
+    category: "Social & Decks"
+    reference_url: "plugin://antigravity-plugins-partners/plugin/canva"
+    availability: "Installed (awaiting Canva OAuth sign-in)"
+    best_for: >
+      Brand-checked LinkedIn carousels, executive slide decks, architecture
+      posters, and bulk-created social visual series from CSV/JSON data.
+    output_format: "Canva Design / PDF / PNG"
+
+  - id: "invideo"
+    name: "invideo (Plugin)"
+    category: "Video & Timeline"
+    reference_url: "plugin://antigravity-plugins-partners/plugin/invideo"
+    availability: "Installed and connected (verified via invideo MCP)"
+    best_for: >
+      AI-assisted multi-track timeline video editing—stitching keyframes,
+      voice-over narration, captions, color grading, and music for episodes.
+    output_format: "MP4 / Editable Timeline"
+
+  - id: "generative_ui"
+    name: "Generative UI (HTML + Tailwind + SVG/Canvas)"
+    category: "Dashboards"
+    reference_url: "builtin://generative_ui"
+    availability: "Built-in Antigravity (inline <=450px or standalone side-pane)"
+    best_for: >
+      Zero-install interactive dashboards, operator rankings, and live parameter
+      simulators (e.g. outage payback sliders) directly inside Antigravity.
+    output_format: "Interactive HTML Artifact"
+
+  - id: "drawio_mcp"
+    name: "Draw.io / Semantic Diagrams (MCP)"
+    category: "Architecture"
+    reference_url: "mcp://mcp/create_diagram"
+    availability: "Built-in MCP server (mcp)"
+    best_for: >
+      Editable Purdue Level 0-5 OT-IT Bridge diagrams, optical data diode
+      boundaries, and Stage-2 maker-checker workflow schematics.
+    output_format: ".drawio / SVG / PNG"
+
+  - id: "eraser_diagrams"
+    name: "Eraser Diagrams"
+    category: "Architecture"
+    reference_url: "skill://eraser-diagrams"
+    availability: "Built-in Skill"
+    best_for: >
+      Crisp, high-contrast architecture, flowchart, and swimlane PNGs generated
+      from structured JSON for LinkedIn and GitHub READMEs.
+    output_format: "PNG"
+
+  - id: "mermaid"
+    name: "Mermaid"
+    category: "Architecture"
+    reference_url: "https://mermaid.js.org/"
+    availability: "Native Markdown & Artifacts"
+    best_for: >
+      Fast, version-controlled flowcharts, sequence diagrams, and xychart-beta
+      plots directly inside GitHub READMEs and chat replies.
+    output_format: "Markdown / SVG"
+
+  - id: "matplotlib"
+    name: "Python Matplotlib + Jupyter (DAK Notebook)"
+    category: "Data Charts"
+    reference_url: "https://matplotlib.org/"
+    availability: "Verified installed locally (Python 3.14) + dak-notebook MCP"
+    best_for: >
+      Reproducible, deterministic statistical charts directly from Petrinex
+      CSVs and processed JSON profiles for GitHub and LinkedIn.
+    output_format: "PNG / .ipynb"
+
+  - id: "magpie_image"
+    name: "Magpie Image (generate_image)"
+    category: "Cinema Keyframes"
+    reference_url: "mcp://magpie-image/generate_image"
+    availability: "Built-in MCP server (magpie-image)"
+    best_for: >
+      Macross Plus / Ghost in the Shell: Innocence hero keyframes and explainer
+      video scene stills (dark Alberta steel, amber gauges, cyan glass).
+    output_format: "PNG"

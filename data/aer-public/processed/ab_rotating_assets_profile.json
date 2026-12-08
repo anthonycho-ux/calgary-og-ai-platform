@@ -1,0 +1,191 @@
+{
+  "source_url": "https://www.petrinex.gov.ab.ca/publicdata/API/Files/AB/Infra/Facility%20Infrastructure/CSV",
+  "csv_member": "Facility Infrastructure-AB.CSV",
+  "total_facilities": 125365,
+  "status_breakdown": {
+    "SUSPENDED": 89208,
+    "ACTIVE": 26887,
+    "ABANDONED": 5974,
+    "NEW": 1443,
+    "RECCERTIFIED": 1125,
+    "RETIRED": 400,
+    "RECEXEMPT": 270,
+    "NON-REPORTING": 34,
+    "CANCELLED": 24
+  },
+  "day1_rotating_wedge": {
+    "active_compressor_stations_601": 2409,
+    "total_compressor_stations_601": 6291,
+    "active_gas_plants_401_406": 446,
+    "total_gas_plants_401_406": 1180,
+    "active_rotating_wedge_total": 2855,
+    "active_wedge_location_completeness_pct": 100.0,
+    "active_by_subtype": {
+      "401": {
+        "description": "GAS PLANT SWEET",
+        "active_count": 311,
+        "total_count": 831
+      },
+      "402": {
+        "description": "GAS PLANT ACID GAS FLARING < 1T/D SULPHUR",
+        "active_count": 47,
+        "total_count": 122
+      },
+      "403": {
+        "description": "GAS PLANT ACID GAS FLARING > 1T/D SULPHUR",
+        "active_count": 27,
+        "total_count": 67
+      },
+      "404": {
+        "description": "GAS PLANT ACID GAS INJECTION",
+        "active_count": 16,
+        "total_count": 67
+      },
+      "405": {
+        "description": "GAS PLANT SULPHUR RECOVERY",
+        "active_count": 38,
+        "total_count": 83
+      },
+      "406": {
+        "description": "GAS PLANT MAINLINE STRADDLE",
+        "active_count": 7,
+        "total_count": 10
+      },
+      "601": {
+        "description": "COMPRESSOR STATION",
+        "active_count": 2409,
+        "total_count": 6291
+      }
+    },
+    "top_10_operators": [
+      {
+        "operator_baid": "0HE9",
+        "operator_name": "CANADIAN NATURAL RESOURCES LIMITED",
+        "active_compressors_601": 467,
+        "active_gas_plants_401_406": 80,
+        "active_wedge_total": 547
+      },
+      {
+        "operator_baid": "A5D4",
+        "operator_name": "CENOVUS ENERGY INC.",
+        "active_compressors_601": 229,
+        "active_gas_plants_401_406": 10,
+        "active_wedge_total": 239
+      },
+      {
+        "operator_baid": "A1H9",
+        "operator_name": "EMBER RESOURCES INC.",
+        "active_compressors_601": 101,
+        "active_gas_plants_401_406": 16,
+        "active_wedge_total": 117
+      },
+      {
+        "operator_baid": "A7AG",
+        "operator_name": "LYNX ENERGY ULC",
+        "active_compressors_601": 90,
+        "active_gas_plants_401_406": 5,
+        "active_wedge_total": 95
+      },
+      {
+        "operator_baid": "A573",
+        "operator_name": "TOURMALINE OIL CORP.",
+        "active_compressors_601": 70,
+        "active_gas_plants_401_406": 21,
+        "active_wedge_total": 91
+      },
+      {
+        "operator_baid": "A2TG",
+        "operator_name": "TAQA NORTH LTD.",
+        "active_compressors_601": 75,
+        "active_gas_plants_401_406": 9,
+        "active_wedge_total": 84
+      },
+      {
+        "operator_baid": "A68P",
+        "operator_name": "CANLIN RESOURCES PARTNERSHIP",
+        "active_compressors_601": 75,
+        "active_gas_plants_401_406": 3,
+        "active_wedge_total": 78
+      },
+      {
+        "operator_baid": "A1GR",
+        "operator_name": "PINE CLIFF ENERGY LTD.",
+        "active_compressors_601": 67,
+        "active_gas_plants_401_406": 6,
+        "active_wedge_total": 73
+      },
+      {
+        "operator_baid": "0AW4",
+        "operator_name": "PARAMOUNT RESOURCES LTD.",
+        "active_compressors_601": 59,
+        "active_gas_plants_401_406": 5,
+        "active_wedge_total": 64
+      },
+      {
+        "operator_baid": "A517",
+        "operator_name": "LONG RUN EXPLORATION LTD.",
+        "active_compressors_601": 58,
+        "active_gas_plants_401_406": 0,
+        "active_wedge_total": 58
+      }
+    ]
+  },
+  "verification_layers": [
+    {
+      "layer": 1,
+      "name": "Syntax & Structure",
+      "passed": true,
+      "severity": "OK",
+      "details": {
+        "column_count": 43,
+        "row_count": 125365
+      }
+    },
+    {
+      "layer": 2,
+      "name": "Semantic & Logic",
+      "passed": true,
+      "severity": "OK",
+      "details": {
+        "null_rates": {
+          "FacilityID": 0.0,
+          "FacilitySubType": 0.0,
+          "FacilityOperationalStatus": 0.0,
+          "OperatorBAID": 0.0
+        },
+        "dates_checked": 461962,
+        "warnings": []
+      }
+    },
+    {
+      "layer": 3,
+      "name": "External Grounding",
+      "passed": true,
+      "severity": "OK",
+      "details": {
+        "active_compressor_stations_601": 2409,
+        "active_gas_plants_401_406": 446
+      }
+    }
+  ],
+  "private_adapter_boundaries": [
+    {
+      "name": "LiveOTTelemetryAdapter",
+      "domain": "Purdue Levels 0-3 (PLC / OPC-UA / OSIsoft PI vibration, thermal, oil tags)",
+      "public_availability": "Never public by safety/security law; crosses optical diode into DMZ.",
+      "adapter_contract": "Maps private tag IDs 1:1 onto Petrinex FacilityID."
+    },
+    {
+      "name": "PrivateERPPOAdapter",
+      "domain": "Purdue Level 4 (SAP PM / IBM Maximo spare-part material masters & PO tables)",
+      "public_availability": "Confidential corporate ERP records; zero public exposure.",
+      "adapter_contract": "Exposes audited Stage-2 read/draft packages behind maker-checker gate."
+    },
+    {
+      "name": "PrivateMSARateCardAdapter",
+      "domain": "Purdue Level 5 (Vendor Master Service Agreements & field-ticket standby rates)",
+      "public_availability": "Confidential commercial contracts; isolated behind synthetic stubs.",
+      "adapter_contract": "Provides deterministic 3-way match validation against field tickets."
+    }
+  ]
+}

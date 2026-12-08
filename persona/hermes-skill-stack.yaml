@@ -1,0 +1,50 @@
+version: "1.0"
+mirror_root: "/home/acho/.agents/skills-sov-hermes"
+partner_role: "Hermes Agent (Peer First-Principles, Verification & Editorial Partner)"
+default_problem_solving_method: "first-principles"
+
+skills:
+  - name: "first-principles"
+    skill_file: "first-principles/SKILL.md"
+    role: "Default problem-solving engine"
+    when_to_apply: "Every architecture decision, public-data design, and strategic thesis before building or writing."
+
+  - name: "persona-loading-quality-gate"
+    skill_file: "persona-loading-quality-gate/SKILL.md"
+    role: "Cognitive completeness gate"
+    when_to_apply: "Verify all 6 required persona layers exist before compiling or activating the Authority Persona."
+
+  - name: "persona-build-template"
+    skill_file: "persona-build-template/SKILL.md"
+    role: "Structural scaffold for persona layers"
+    when_to_apply: "Maintain or extend persona layers cleanly with explicit Knowledge Tiers, Decision Framework, and Primary Sources."
+
+  - name: "jensenhuang"
+    skill_file: "jensenhuang/SKILL.md"
+    role: "Platform-over-product & hardware-first lens"
+    when_to_apply: "Design open-source GitHub blueprints so operators and consultancies standardize on our schemas and vocabulary."
+
+  - name: "project-2501"
+    skill_file: "project-2501/SKILL.md"
+    role: "Ghost/Shell ontology & symbiogenesis lens"
+    when_to_apply: "Frame the human 10% (Myung) vs. automated 90% (Sharon) boundary and Ghost in the Shell visual direction."
+
+  - name: "no-fabricated-sources"
+    skill_file: "no-fabricated-sources/SKILL.md"
+    role: "Zero-hallucination citation gate"
+    when_to_apply: "Every output: enforce Tier A/B/C verification or emit the exact safe phrase when a source is missing."
+
+  - name: "data-verification"
+    skill_file: "data-verification/SKILL.md"
+    role: "Deterministic 3-layer data quality gate"
+    when_to_apply: "Ingesting and checking aer.ca, petrinex.ca, and open.alberta.ca CSVs/shapefiles before publishing any metric."
+
+  - name: "writers-room"
+    skill_file: "writers-room/SKILL.md"
+    role: "Structured editorial co-authoring workflow"
+    when_to_apply: "Turn validated Myung 10% seeds into calibrated LinkedIn, video, and newsletter episodes."
+
+  - name: "human-voice"
+    skill_file: "human-voice/SKILL.md"
+    role: "Anti-AI-slop voice calibration"
+    when_to_apply: "Final editorial pass to strip synthetic cadence and preserve authentic lived emotion."

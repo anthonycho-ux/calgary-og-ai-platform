@@ -1,0 +1,39 @@
+# Calgary Oil & Gas AI Platform
+
+Open-source architecture, public-data-anchored supply chain playbooks, and a multi-format storytelling engine bridging **San Francisco frontier AI** with **Calgary & Houston physical energy infrastructure**.
+
+- **Default Problem-Solving Method:** First Principles (`first-principles`)
+- **Persona Standard:** Passes the **6-Layer Hermes Persona Quality Gate** (`persona/authority-persona.md`)
+- **Loaded Hermes Skill Stack:** 9 verified skills registered in `persona/hermes-skill-stack.yaml` from `/home/acho/.agents/skills-sov-hermes/`
+
+## Four-Pillar Architecture
+
+| Directory | Status | Purpose |
+| :--- | :--- | :--- |
+| `persona/` | **Active (Built)** | 6-Layer Expert Authority Persona ("The Calgary Convergence Architect"), First-Principles system prompt, Hermes 9-skill manifest (`hermes-skill-stack.yaml`), Myung 10% Seed YAML schema, and OOP validator/compiler (`persona_loader.py`). |
+| `data/aer-public/` | *Planned* | Live ingestors for public Alberta ground truth: `aer.ca` ST102 (Subtype 601 compressors & Subtypes 401–406 gas plants), ST37, ST60/ST60B, `Pipelines_SHP.zip`, Compliance Dashboard, `petrinex.ca` volumetrics, and `open.alberta.ca` spring road-ban lists. |
+| `playbook/` | *Planned* | Jensen-style open-source Calgary O&G Agentic SCM & OT-IT Bridge runnable modules (1:1 Asset-to-ERP schemas, optical-diode DMZ simulators, Stage-2 Maker-Checker MCP demos). |
+| `episodes/` | *Planned* | *Macross Plus* / *Ghost in the Shell: Innocence* visual storytelling pipeline outputs (LinkedIn flagships, narrated explainers, X threads, GitHub companion briefs). |
+
+## Quickstart
+
+Verify the 6-layer persona quality gate, all 9 Hermes skill files, and all four output format compilers:
+
+```bash
+python3 persona/persona_loader.py --verify
+```
+
+Compile a specific seed into a target prompt payload:
+
+```bash
+python3 persona/persona_loader.py \
+  --seed persona/examples/ep01-calgary-seed.yaml \
+  --format linkedin_flagship \
+  --json
+```
+
+Run the test suite:
+
+```bash
+python3 -m unittest discover -s tests -v
+```

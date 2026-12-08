@@ -1,0 +1,70 @@
+version: "1.0"
+schema_name: "myung_10_percent_seed"
+description: >
+  Input contract for the human 10% seed ('Myung behind the console') that feeds
+  the Calgary Oil & Gas AI Authority Persona and automated storytelling pipeline.
+
+required_fields:
+  - episode_id
+  - working_title
+  - resume_fact
+  - scene
+  - gut_emotion
+  - endgame_lightbulb
+  - contrarian_bet
+  - personal_stake
+  - public_data_anchors
+  - nda_boundaries
+  - target_formats
+
+allowed_formats:
+  - linkedin_flagship
+  - explainer_video
+  - github_playbook
+  - x_thread
+
+banned_hype_phrases:
+  - "delve"
+  - "game-changer"
+  - "unlock synergies"
+  - "paradigm shift"
+  - "replace all corporate functions"
+
+field_specs:
+  episode_id:
+    type: string
+    description: "Short identifier, e.g. ep01-calgary-scm-paralysis"
+  working_title:
+    type: string
+    description: "Episode or module working title"
+  resume_fact:
+    type: string
+    description: "1-2 literal, anonymized lines from resume or consulting history"
+  scene:
+    type: string
+    description: "Concrete physical room, winter site, or ERP cutover moment"
+  gut_emotion:
+    type: string
+    description: "Honest human emotion (exhaustion, fear, urgency, frustration) never found on a resume"
+  endgame_lightbulb:
+    type: string
+    description: "Hands-on AI harness insight colliding with physical/safety reality"
+  contrarian_bet:
+    type: string
+    description: "Structural prediction on who stalls vs. who captures the margin edge"
+  personal_stake:
+    type: string
+    description: "What you are personally building or betting on across Calgary and San Francisco"
+  public_data_anchors:
+    type: list_of_objects
+    required_keys:
+      - source
+      - dataset
+      - purpose
+    description: "Verifiable public datasets replacing ungrounded assumptions"
+  nda_boundaries:
+    type: string
+    description: "Explicit anonymization and private-boundary rules"
+  target_formats:
+    type: list_of_strings
+    description: "Subset of allowed_formats to render from this seed"
