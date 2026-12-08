@@ -31,8 +31,8 @@ class MetallurgyLeadProfile:
 
 
 @dataclass(frozen=True)
-class AlbertaThawWindow:
-    """Regional Alberta spring breakup window governed by 25 cm frost-probe thaw depth."""
+class HeuristicSeasonalWindow:
+    """Heuristic Alberta spring road-ban calendar window by township band (not live frost-probe telemetry)."""
 
     region: str
     township_min: int
@@ -41,7 +41,6 @@ class AlbertaThawWindow:
     start_day: int
     end_month: int
     end_day: int
-    frost_probe_trigger_cm: int = 25
     axle_weight_cap_pct: int = 75
 
     def contains_date(self, target: date) -> bool:
@@ -60,10 +59,12 @@ class AlbertaLogisticsMetallurgyEngine:
 
     SOUR_PLANT_SUBTYPES: frozenset[str] = frozenset({"402", "403", "404", "405"})
 
-    THAW_WINDOWS: tuple[AlbertaThawWindow, ...] = (
-        AlbertaThawWindow("South (Twp 1-35)", 1, 35, 2, 25, 4, 30),
-        AlbertaThawWindow("Central (Twp 36-70)", 36, 70, 3, 10, 5, 20),
-        AlbertaThawWindow("North (Twp 71-126)", 71, 126, 4, 1, 6, 5),
+    ROAD_BAN_SOURCE: str = "heuristic_seasonal_proxy"
+
+    HEURISTIC_SEASONAL_WINDOWS: tuple[HeuristicSeasonalWindow, ...] = (
+        HeuristicSeasonalWindow("South (Twp 1-35)", 1, 35, 2, 25, 4, 30),
+        HeuristicSeasonalWindow("Central (Twp 36-70)", 36, 70, 3, 10, 5, 20),
+        HeuristicSeasonalWindow("North (Twp 71-126)", 71, 126, 4, 1, 6, 5),
     )
 
     METALLURGY_PROFILES: tuple[MetallurgyLeadProfile, ...] = (
@@ -94,9 +95,9 @@ class AlbertaLogisticsMetallurgyEngine:
         """Compose with Module 01 PetrinexFacilityIngestor for verified public ground truth."""
         self.ingestor = ingestor or PetrinexFacilityIngestor()
 
-    def classify_thaw_window(self, township: int) -> AlbertaThawWindow:
-        """Map an Alberta numeric township (1-126) to its regional spring thaw window."""
-        for window in self.THAW_WINDOWS:
+    def classify_seasonal_window(self, township: int) -> HeuristicSeasonalWindow:
+        """Map an Alberta numeric township (1-126) to its heuristic spring seasonal window."""
+        for window in self.HEURISTIC_SEASONAL_WINDOWS:
             if window.township_min <= township <= window.township_max:
                 return window
         raise ValueError(f"Alberta township out of range (1-126): {township}")
@@ -117,7 +118,7 @@ class AlbertaLogisticsMetallurgyEngine:
     def evaluate_facility(self, row: dict[str, str], target_turnaround: date) -> dict[str, Any]:
         """Compute road-ban collision, pre-thaw staging date, and metallurgy order deadline."""
         township = int(str(row["FacilityTownship"]).strip())
-        window = self.classify_thaw_window(township)
+        window = self.classify_seasonal_window(township)
         sour = self.is_sour_service(row)
 
         # Heavy-haul equipment must arrive on site 14 days prior to turnaround window
@@ -146,6 +147,7 @@ class AlbertaLogisticsMetallurgyEngine:
             "location": str(row["FacilityLocation"]).strip(),
             "township": township,
             "thaw_region": window.region,
+            "road_ban_source": self.ROAD_BAN_SOURCE,
             "sour_service": sour,
             "governing_component": governing.component_class,
             "road_ban_collision": collision,
@@ -195,6 +197,12 @@ class AlbertaLogisticsMetallurgyEngine:
         report = {
             "source_csv": csv_name,
             "target_turnaround_date": target_turnaround.isoformat(),
+            "road_ban_source": self.ROAD_BAN_SOURCE,
+            "road_ban_data_note": (
+                "open.alberta.ca publishes provincial road ban lists as PDFs rather than "
+                "bulk CSV/XLSX datasets; road-ban windows here are deterministic township "
+                "seasonal calendar proxies, not live 25 cm frost-probe telemetry."
+            ),
             "active_wedge_evaluated": len(evaluated),
             "regional_breakdown": dict(region_counts),
             "road_ban_collisions_by_region": dict(collision_counts),
@@ -202,7 +210,7 @@ class AlbertaLogisticsMetallurgyEngine:
             "sour_service_facilities": sour_total,
             "sour_service_with_road_ban_collision": sour_with_collision,
             "metallurgy_profiles": [asdict(m) for m in self.METALLURGY_PROFILES],
-            "thaw_windows": [asdict(w) for w in self.THAW_WINDOWS],
+            "heuristic_seasonal_windows": [asdict(w) for w in self.HEURISTIC_SEASONAL_WINDOWS],
             "high_risk_sour_collision_samples": high_risk_samples,
         }
         if output_path is not None:
@@ -241,7 +249,7 @@ class ConstraintsCLI:
             f"for target turnaround {report['target_turnaround_date']}"
         )
         print(
-            f"Road-ban collisions (25 cm frost-probe window): "
+            f"Road-ban collisions ({report['road_ban_source']}): "
             f"{report['total_road_ban_collisions']} total | "
             f"Sour-service facilities: {report['sour_service_facilities']} "
             f"({report['sour_service_with_road_ban_collision']} with road-ban collision)"

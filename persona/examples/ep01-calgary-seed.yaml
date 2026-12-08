@@ -2,23 +2,27 @@ episode_id: "ep01-calgary-compression-bridge"
 working_title: "Why Legacy Calgary Committees Stall—and Where One-Way Glass Unlocks the Physical Edge"
 
 resume_fact: >
-  Former contractor supporting Alberta Energy Regulator (AER) public data workflows
-  and supply chain management (SCM) optimization across Western Canadian oil and gas operations.
+  Former data/analytics contractor supporting methane-emissions dashboard delivery and
+  supply chain management (SCM) optimization across Western Canadian energy operations.
 
 scene: >
-  [EDIT WITH YOUR SPECIFIC ROOM MEMORY]: Sitting inside a downtown Calgary high-rise
-  steering committee reviewing a straightforward spare-parts and field-ticket bottleneck
-  while critical rotating compression assets waited on multi-week manual exception clearances.
+  Contracting on a methane emissions dashboard during a 700-table migration across three
+  Oracle systems into a reporting data warehouse. Weeks before Christmas, I sat idle
+  warming a chair because requirements were stalled after three unanswered requests.
+  I called a sit-down with the lead analyst and program director simply to clarify who
+  owned the delay—and watched leadership smooth over the bottleneck with "we're all a
+  team" theater while millions burned in slow motion.
 
 gut_emotion: >
-  [EDIT WITH YOUR HONEST EMOTION]: It was not incompetence in the room—it was quiet
-  institutional fear. Nobody wanted personal blame for touching a live workflow, so
-  valid hydrocarbon process-safety discipline quietly bled into corporate ledger paralysis.
+  Quiet disbelief and exhaustion. Watching sharp managers get shut down by opaque
+  internal politics, and watching public and industry dollars evaporate while nobody
+  would put an honest blocker in writing.
 
 endgame_lightbulb: >
-  Testing frontier agentic harnesses hands-on proved that clerical ERP exception assembly,
-  MSA cross-checking, and lead-time triage now collapse from weeks into minutes—yet any
-  agent touching physical hydrocarbons without hardware separation dies at the CISO gate.
+  Modern agentic harnesses do not dodge three emails before Christmas or hide behind
+  meeting theater. They respond instantly with measured data, expose missing inputs
+  deterministically, and leave an auditable trail—yet any agent touching physical
+  hydrocarbons without hardware separation still dies at the CISO gate.
 
 contrarian_bet: >
   Most legacy Canadian energy majors will not lead agentic AI adoption because their

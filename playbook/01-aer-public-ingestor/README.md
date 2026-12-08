@@ -8,24 +8,31 @@ From first principles, a Calgary or Houston operator does not need a generic hor
 
 ## Public Data Ground Truth
 
-- **Verified Public Endpoint:** `https://www.petrinex.gov.ab.ca/publicdata/API/Files/AB/Infra/Facility%20Infrastructure/CSV`
-- **Archive Member:** `Facility Infrastructure-AB.CSV` (nested inside `Facility Infrastructure-AB.csv.zip`)
-- **Measured Snapshot Counts (Verified by `ingestor.py`):**
+- **Verified Facility Infrastructure Endpoint:** `https://www.petrinex.gov.ab.ca/publicdata/API/Files/AB/Infra/Facility%20Infrastructure/CSV`
+  - **Archive Member:** `Facility Infrastructure-AB.CSV` (nested inside `Facility Infrastructure-AB.csv.zip`)
   - **Total Alberta Facilities:** `125,365` (`43` schema columns; `26,887` `ACTIVE`, `89,208` `SUSPENDED`)
   - **ACTIVE Compressor Stations (`601`):** `2,409` active (`6,291` total)
   - **ACTIVE Gas Plants (`401–406`):** `446` active (`1,180` total — including `311` Sweet, `47` Acid Gas Flaring `<1T/D`, `27` Acid Gas Flaring `>1T/D`, `16` Acid Gas Injection, `38` Sulphur Recovery, `7` Mainline Straddle)
   - **Day-1 Rotating Wedge Total:** `2,855` active facilities (`100.0%` with `FacilityLocation`)
+- **Verified Conventional Volumetric Endpoint (`2026-10`):** `https://www.petrinex.gov.ab.ca/publicdata/API/Files/AB/Vol/2026-10/CSV`
+  - **Archive Member:** `Vol_2026-10-AB.CSV` (nested inside `Vol_2026-10-AB.csv.zip`; `556,441` rows, `30` schema columns)
+  - **Gas Plant (`401–406`) Throughput Join:** `426` reporting gas plants (`426/426` matched to `FacilityID` in Facility Infrastructure; standalone `601` compressor stations do not report monthly Petrinex facility volumes)
+  - **Measured Monthly Throughput (`2026-10`):** `20,673,099.20 e3m3` gas receipts (`REC`), `19,049,736.00 e3m3` gas dispositions (`DISP`), `4,754,939.20 m3` liquids dispositions (`DISP`), `4,324,376.40 m3` liquids processed (`PROC`)
+  - **Sour-Service Coverage:** `130` of `426` reporting gas plants (`402–405` subtypes or `ACGAS`/`SUL` products), including `28` of the `top_50_by_throughput` facilities
 
 ## Reference Architecture
 
 ```text
-Petrinex AB Facility Infrastructure ZIP
+Petrinex AB Facility Infrastructure ZIP + Petrinex AB Conventional Volumetric ZIP
    │
    ▼
-[ThreeLayerVerifier] (Deterministic — zero LLM judgment)
-   ├── Layer 1: Syntax & Structure   (10 required columns, non-empty rows)
-   ├── Layer 2: Semantic & Logic     (critical ID null rates <=20%, 461,962 dates valid)
-   └── Layer 3: External Grounding   (active 601 compressors > 0 & 401-406 gas plants > 0)
+[ThreeLayerVerifier + VolumetricThreeLayerVerifier] (Deterministic — zero LLM judgment)
+   ├── Layer 1: Syntax & Structure   (required columns, non-empty rows)
+   ├── Layer 2: Semantic & Logic     (critical ID null rates <=20%, dates & numeric volumes valid, '***' masked)
+   └── Layer 3: External Grounding   (active 601/401-406 counts > 0 & positive gas/liquids throughput)
+   │
+   ▼
+[PetrinexVolumetricIngestor] -> Join on FacilityID + rank top_50_by_throughput + flag sour_service
    │
    ▼
 data/aer-public/processed/ab_rotating_assets_profile.json
@@ -44,6 +51,7 @@ Public regulatory datasets deliberately stop at the facility boundary. Private o
 ```bash
 python3 /home/acho/.gemini/antigravity/scratch/calgary-og-ai-platform/playbook/01-aer-public-ingestor/ingestor.py \
   --input /home/acho/.gemini/antigravity/scratch/calgary-og-ai-platform/data/aer-public/raw/ab_facility_infrastructure.zip \
+  --volumetric /home/acho/.gemini/antigravity/scratch/calgary-og-ai-platform/data/aer-public/raw/ab_vol_2026-10.zip \
   --output /home/acho/.gemini/antigravity/scratch/calgary-og-ai-platform/data/aer-public/processed/ab_rotating_assets_profile.json
 
 python3 -m unittest discover -s /home/acho/.gemini/antigravity/scratch/calgary-og-ai-platform/tests -v

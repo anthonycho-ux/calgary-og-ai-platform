@@ -11,7 +11,12 @@ Each Monday at **9:00 AM (`America/Edmonton`)**, the automation picks the first 
 
 - [ ] **Week 2 — Alberta Spring Thaw Road-Ban & Forging Lead-Time Constraint Engine**
   - **Targets:** `playbook/02-logistics-metallurgy-constraints/`, `episodes/week-02-linkedin.md`
-  - **Scope:** Overlay `open.alberta.ca` annual road-ban / 25 cm frost-probe rules and 50–75 week metallurgy queues (heavy-wall Inconel vessels, packaged compression trains, Charpy melt resets) onto real `ST102` facility coordinates.
+  - **Status:** In progress — hardening public-data vs. heuristic boundary (removing any live 25 cm frost-probe telemetry pretense).
+  - **Scope:** Overlay `open.alberta.ca` live road-ban data (`road_ban_source: "open_alberta_live"`) where machine-readable records exist, and explicitly tag township seasonal fallback rules as a heuristic proxy (`HeuristicSeasonalWindow`, `road_ban_source: "heuristic_seasonal_proxy"`), paired with 50–75 week metallurgy queues (heavy-wall Inconel vessels, packaged compression trains, Charpy melt resets) onto real `ST102` facility coordinates.
+
+## External Operator Validation Gate (Required Before Weeks 3-6)
+
+> **Hard Gate:** Do not advance to **Weeks 3–6** (optical-diode DMZ, 1:1 ERP Material Master bridge, 3-way field-ticket match, CFO/PE payback simulator) until **at least 1 real Calgary or Houston reliability or supply chain management (SCM) lead** reviews **Modules 01–02** against a **real material-master export** (SAP PM / Maximo MAS) and confirms schema alignment, asset criticality mapping, and constraint accuracy.
 
 - [ ] **Week 3 — Purdue Level 3.5 One-Way Optical Diode Simulator & <10% False-Positive Gate**
   - **Targets:** `playbook/03-one-way-diode-dmz/`, `episodes/week-03-linkedin.md`

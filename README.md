@@ -15,6 +15,15 @@ Open-source architecture, public-data-anchored supply chain playbooks, and a mul
 | `playbook/` | *Planned* | Jensen-style open-source Calgary O&G Agentic SCM & OT-IT Bridge runnable modules (1:1 Asset-to-ERP schemas, optical-diode DMZ simulators, Stage-2 Maker-Checker MCP demos). |
 | `episodes/` | *Planned* | *Macross Plus* / *Ghost in the Shell: Innocence* visual storytelling pipeline outputs (LinkedIn flagships, narrated explainers, X threads, GitHub companion briefs). |
 
+## Open-Source Core vs. Commercial Chokepoint
+
+This repository separates verifiable public infrastructure from private enterprise integration:
+
+| Layer | License / Access | Included Scope |
+| :--- | :--- | :--- |
+| **Open-Source Core** | **MIT** (Public Repo) | Public-data ingestors (`aer.ca`, `petrinex.ca`, `open.alberta.ca`), 3-layer deterministic verifiers (syntax, semantic, external grounding), Purdue Level 3.5 optical-diode specs, and synthetic Stage-2 Maker-Checker MCP demos. |
+| **Commercial Chokepoint** | **Private / Commercial** | Production SAP PM, Maximo MAS, and OSIsoft PI connectors, client-specific Management of Change (MOC) routing, and forward-deployed implementation. |
+
 ## Quickstart
 
 Verify the 6-layer persona quality gate, all 9 Hermes skill files, and all four output format compilers:
