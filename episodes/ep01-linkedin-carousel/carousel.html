@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0b0d10;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+  .slide{width:1080px;height:1350px;padding:80px;position:relative;overflow:hidden;page-break-after:always}
+  .grey{color:#8b93a0}.dim{color:#565e6b}.faint{color:#3a414c}
+  .steel{background:#10141a}.steel2{background:#161a20}
+  .data{color:#4fd8f0}.amber{color:#f5a623}.red{color:#e85454}.frost{color:#7db8d8}
+  .kicker{font-size:20px;letter-spacing:.28em;text-transform:uppercase;color:#3a414c}
+  h1{font-size:88px;line-height:1.06;font-weight:700;color:#c8cfd9;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:#f5a623}
+  .sub{font-size:30px;color:#565e6b;max-width:840px;line-height:1.5;margin-top:28px}
+  .bignum{font-size:200px;font-weight:700;line-height:1}
+  .bignum small{font-size:36px;color:#565e6b;font-weight:400}
+  .lbl{font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:#565e6b}
+  .body{font-size:32px;line-height:1.55;color:#8b93a0}
+  .body b{color:#c8cfd9;font-weight:600}
+  .body .data{font-weight:600}
+  .card{border:1px solid #232932;border-radius:14px;background:#161a20;padding:34px 38px;margin-bottom:18px}
+  .stamp{font-size:16px;letter-spacing:.18em;border:1px solid #3a414c;border-radius:4px;padding:3px 10px;color:#565e6b}
+  .stamp.open{color:#f5a623;border-color:rgba(245,166,35,.5)}
+  .stamp.live{color:#f5a623;border-color:rgba(245,166,35,.6)}
+  .bartrack{height:10px;background:#14181e;border-radius:5px;margin-top:6px}
+  .bartrack i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:#7db8d8;opacity:.75;display:block;height:10px}
+  .barwrap{position:relative}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+  .pair div{border:1px solid #232932;border-radius:14px;background:#161a20;padding:36px;text-align:center}
+  .pair .pn{font-size:72px;font-weight:700;color:#4fd8f0}
+  .pair .pl{font-size:20px;color:#565e6b;margin-top:8px;line-height:1.4}
+  .footer{position:absolute;bottom:52px;left:80px;right:80px;font-size:16px;color:#3a414c;line-height:1.5}
+  .pagenum{position:absolute;bottom:52px;right:80px;font-size:18px;color:#3a414c}
+  .rule{height:1px;background:#232932;margin:36px 0}
+  .mono-line{font-size:26px;color:#565e6b;line-height:2}
+  .mono-line b{color:#c8cfd9;font-weight:600}
+  .redblock{margin-top:34px;border-left:4px solid #e85454;padding:30px 34px;background:rgba(232,84,84,.06)}
+  .redblock .rn{font-size:130px;font-weight:700;color:#e85454;line-height:1}
+  .foot-note{font-size:18px;color:#3a414c;margin-top:14px}
+  .cta{margin-top:44px;border:1px solid rgba(245,166,35,.4);border-radius:14px;padding:38px;background:rgba(245,166,35,.05)}
+  .cta .ct{font-size:44px;font-weight:700;color:#c8cfd9}
+  .cta .cu{font-size:28px;color:#f5a623;margin-top:12px}
+</style></head><body>
+
+<!-- S1 HOOK -->
+<div class="slide steel">
+  <div class="kicker">Calgary O&amp;G · AI playbook · EP01</div>
+  <div style="margin-top:280px">
+    <h1>Did you<br>order<br><em>in time?</em></h1>
+    <p class="sub">A spring-2027 turnaround in central Alberta needed its heavy steel ordered months ago. The windows are closed. The next one isn't — yet. Every date below is computable, not asserted.</p>
+  </div>
+  <div class="footer">Real data: Petrinex Facility Infrastructure 2026-10 · verified 3-layer pipeline</div>
+  <div class="pagenum">1 / 10</div>
+</div>
+
+<!-- S2 COUNTDOWN -->
+<div class="slide">
+  <div class="kicker">The clock that is still running</div>
+  <div class="lbl" style="margin-top:60px">Central heavy-haul cutoff · spring 2027</div>
+  <div class="bignum amber" style="margin-top:20px">85<small> days left</small></div>
+  <div class="foot-note" style="color:#565e6b;margin-top:14px">as of 2026-12-08 · recomputed at render</div>
+  <p class="body" style="margin-top:36px">After <b>2027-03-03</b>, thaw bans close heavy-haul movement across central Alberta until the frost leaves. Whatever hasn't shipped waits until 2028.</p>
+  <p class="body" style="margin-top:22px"><span class="data">1,973 of Alberta's 2,855 active rotating assets</span> — compressors and gas plants — sit inside the thaw zone.</p>
+  <div class="footer">Shipped equipment must beat the ban; the model's ship-by: 2027-03-03</div>
+  <div class="pagenum">2 / 10</div>
+</div>
+
+<!-- S3 CLOSED WINDOWS -->
+<div class="slide steel2">
+  <div class="kicker">All three windows · CLOSED</div>
+  <div style="margin-top:44px">
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="body" style="font-size:30px"><b>Packaged compression train</b> · 60–72 wk</span><span class="stamp">CLOSED</span></div><div class="mono-line" style="margin-top:14px">PO window 2025-10-15 → 2026-01-07 · +18 wk Charpy penalty</div></div>
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="body" style="font-size:30px"><b>Heavy-wall Inconel vessel</b> · 50–75 wk</span><span class="stamp">CLOSED</span></div><div class="mono-line" style="margin-top:14px">PO window 2025-09-24 → 2026-03-18 · +20 wk · sour service mandates</div></div>
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="body" style="font-size:30px"><b>Severe-service valve</b> · 39–60 wk</span><span class="stamp">CLOSED</span></div><div class="mono-line" style="margin-top:14px">PO window 2026-01-07 → 2026-06-03 · +12 wk</div></div>
+  </div>
+  <p class="sub" style="margin-top:30px">Even at best-case lead time, an order placed today arrives after the thaw. For spring 2027, the latest acceptable purchase order date has already passed for every heavy component.</p>
+  <div class="footer">Windows = ship-by date minus documented metallurgy lead times</div>
+  <div class="pagenum">3 / 10</div>
+</div>
+
+<!-- S4 THAW PHYSICS -->
+<div class="slide">
+  <div class="kicker">The physics underneath</div>
+  <div class="lbl" style="margin-top:60px">Active rotating wedge by thaw region · 2,855 assets</div>
+  <div style="margin-top:36px">
+    <div class="lbl" style="font-size:18px">Central · Twp 36–70 — bans bite hardest</div>
+    <div class="barwrap" style="margin-top:10px"><div class="bartrack"><i style="width:54.9%"></i></div></div>
+    <div class="lbl" style="font-size:18px;margin-top:26px">South · Twp 1–35</div>
+    <div class="barwrap" style="margin-top:10px"><div class="bartrack"><i style="width:30.9%"></i></div></div>
+    <div class="lbl" style="font-size:18px;margin-top:26px">North · Twp 71–126</div>
+    <div class="barwrap" style="margin-top:10px"><div class="bartrack"><i style="width:14.2%"></i></div></div>
+  </div>
+  <p class="sub" style="margin-top:34px"><span class="data">69.1%</span> of the active wedge sits inside thaw-collision townships. Bars at true scale.</p>
+  <div class="footer">Source: ab_logistics_metallurgy_risk.json — township seasonal proxy</div>
+  <div class="pagenum">4 / 10</div>
+</div>
+
+<!-- S5 THE 121 -->
+<div class="slide steel">
+  <div class="kicker">Where the pain concentrates</div>
+  <div class="redblock">
+    <div class="rn">121</div>
+    <p class="body" style="margin-top:22px">facilities at the worst intersection: <b>sour service × thaw collision.</b> They needed the Inconel vessel — the longest lead, the harshest Charpy penalty. These are the turnarounds most likely to slip into 2028.</p>
+  </div>
+  <p class="body" style="margin-top:40px">This is the only red number on this deck. It earned the color.</p>
+  <div class="footer">Subtypes 402–405 acid/sour gas plants + sour-service compressors</div>
+  <div class="pagenum">5 / 10</div>
+</div>
+
+<!-- S6 MODEL, DEMOTED -->
+<div class="slide steel2">
+  <div class="kicker">What late costs · model, not measurement</div>
+  <div class="card" style="border-style:dashed;border-color:#3a414c;margin-top:60px">
+    <div class="lbl" style="font-size:16px;margin-bottom:18px">Parameters exposed — weighted below the dated facts above</div>
+    <div class="mono-line" style="font-size:30px"><b>128.5</b> unplanned outages / yr · wedge-wide (4.5 per 100 assets)</div>
+    <div class="mono-line" style="font-size:30px"><b>$876k</b> per outage · 3 days × $260k + 3.2× repair premium</div>
+    <div class="mono-line" style="font-size:30px"><b>$112.5M</b> status-quo bleed / yr · asset-side only</div>
+    <div class="mono-line" style="font-size:30px"><b>$65.2M</b> recoverable at 60% capture</div>
+  </div>
+  <p class="sub" style="margin-top:30px">This is arithmetic with assumptions, not ground truth — so it sits below the dates. The dates don't need it.</p>
+  <div class="footer">gateway.py · simulate_operator_pnl parameters</div>
+  <div class="pagenum">6 / 10</div>
+</div>
+
+<!-- S7 GOVERNANCE PAIR -->
+<div class="slide">
+  <div class="kicker">Capital is never the constraint</div>
+  <div class="pair" style="margin-top:90px">
+    <div><div class="pn">0.9<small style="font-size:28px"> mo</small></div><div class="pl">CNRL · 547 assets<br>largest wedge in Alberta</div></div>
+    <div><div class="pn">8.6<small style="font-size:28px"> mo</small></div><div class="pl">Long Run · 58 assets<br>smallest in the top ten</div></div>
+  </div>
+  <p class="body" style="margin-top:56px;max-width:880px">Payback under nine months at every scale. The constraint was never money — it's whether governance can sign a purchase order inside a window. <b>The 2027 windows didn't die by decision. They died by default.</b></p>
+  <div class="footer">Deterministic payback · $950k implementation · Petrinex wedge counts</div>
+  <div class="pagenum">7 / 10</div>
+</div>
+
+<!-- S8 ACT 3 -->
+<div class="slide steel2">
+  <div class="kicker" style="color:#f5a623">Act 3 — the window still open</div>
+  <div style="margin-top:60px"><h1 style="font-size:72px">Spring 2028<br>is still <em>yours.</em></h1></div>
+  <div class="lbl" style="margin-top:56px">Compression-train PO deadline for spring 2028 · 2027-01-08</div>
+  <div class="bignum amber" style="margin-top:16px">31<small> days left</small></div>
+  <div class="foot-note" style="color:#565e6b;margin-top:14px">as of 2026-12-08 · deadline 2027-01-08</div>
+  <p class="body" style="margin-top:30px">Same math, one year forward. The longest-lead component's procurement window is open now — and closes first, exactly as it did for 2027, exactly as quietly.</p>
+  <div class="footer">Target turnaround 2028-05-15 · ship-by 2028-03-03 · same township seasonal proxy</div>
+  <div class="pagenum">8 / 10</div>
+</div>
+
+<!-- S9 CLOSING -->
+<div class="slide">
+  <div class="kicker">The mirror</div>
+  <div style="margin-top:120px">
+    <p class="body" style="font-size:40px;line-height:1.5;max-width:900px">Thirty-one days for the longest-lead steel. The window doesn't care how aware you are of it. <b>Awareness was never the bottleneck. The signature is.</b></p>
+  </div>
+  <div class="mono-line" style="margin-top:80px;font-size:24px">
+    Vessel window · open · 101 days<br>
+    Valve window · opens Jan 8 · 178 days<br>
+    Falsifiers · heavy-haul spot rates Q1-2027 · Petrinex 2027 volumetric slippage · sour plants (402–405) first
+  </div>
+  <div class="footer">The deck is built so you can check every claim. That was the point.</div>
+  <div class="pagenum">9 / 10</div>
+</div>
+
+<!-- S10 CTA -->
+<div class="slide steel">
+  <div class="kicker">Open core · public data first</div>
+  <div style="margin-top:120px">
+    <div class="cta">
+      <div class="ct">The full artifact is live.</div>
+      <div class="cu">github.com/anthonycho-ux/calgary-og-ai-platform</div>
+      <p class="body" style="margin-top:24px;font-size:26px">Petrinex-grounded playbook · deterministic verifiers · one-way optical diode specs · Stage-2 human gates. Open source core; private ERP connectors behind swappable adapters.</p>
+    </div>
+    <p class="sub" style="margin-top:44px;font-size:24px">For energy and tech builders in Calgary, Houston, and San Francisco: where have you seen status theater stall a straightforward data fix?</p>
+  </div>
+  <div class="footer">EP01 · One-Way Glass · compiled 2026-12-08 · zero fabricated sources</div>
+  <div class="pagenum">10 / 10</div>
+</div>
+
+</body></html>
