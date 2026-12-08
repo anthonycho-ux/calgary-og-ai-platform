@@ -8,7 +8,7 @@
 
 Every energy transformation starts as a software story and hits a wall of institutional inertia.
 
-Years ago in Calgary, I contracted on a methane emissions dashboard during a 700-table migration across three Oracle systems into a reporting warehouse. Weeks before Christmas, I sat idle warming a chair because requirements were stalled after three unanswered requests.
+Years ago in Calgary, I contracted on a methane emissions dashboard during a 700-table legacy-to-warehouse migration under three long-tenured executive gatekeepers—inside-jokingly called "the three oracles"—who held final veto over which projects survived. Weeks before Christmas, I sat idle warming a chair because requirements were stalled after three unanswered requests.
 
 When I finally called a sit-down to put the blocker on record, leadership smoothed it over with "we are all one team" theater. Good ideas from sharp directors died in opaque politics while millions burned in slow motion.
 
