@@ -2,6 +2,7 @@
 
 Open-source architecture, public-data-anchored supply chain playbooks, and a multi-format storytelling engine bridging **San Francisco frontier AI** with **Calgary & Houston physical energy infrastructure**.
 
+- **Project Charter & Distribution Strategy:** [CHARTER.md](CHARTER.md)
 - **Default Problem-Solving Method:** First Principles (`first-principles`)
 - **Persona Standard:** Passes the **6-Layer Hermes Persona Quality Gate** (`persona/authority-persona.md`)
 - **Loaded Hermes Skill Stack:** 9 verified skills registered in `persona/hermes-skill-stack.yaml` from `/home/acho/.agents/skills-sov-hermes/`
