@@ -1,0 +1,432 @@
+{
+  "series": "AECO-C natural gas futures curve, C$/GJ",
+  "source": "Gas Alberta public chart JSON (gasalberta.com/actions/charts/default); republishes ICE NGX AB-NIT index values; no explicit open licence \u2014 factual price points, low copyright risk, documented gray area.",
+  "endpoint": "https://www.gasalberta.com/actions/charts/default?id=aeco_c_futures",
+  "fetched_at": "2026-12-08T11:30:31-06:00",
+  "delivery_label_note": "Labels kept verbatim; 'Feb-30'-style labels are not real calendar months and are not converted to dates.",
+  "curve": [
+    {
+      "delivery_label": "Jan-27",
+      "delivery_month_num": 1,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.87,
+      "price_year_ago_cad_gj": 2.04,
+      "price_month_ago_cad_gj": 2.09
+    },
+    {
+      "delivery_label": "Feb-27",
+      "delivery_month_num": 2,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.87,
+      "price_year_ago_cad_gj": 2.06,
+      "price_month_ago_cad_gj": 2.1
+    },
+    {
+      "delivery_label": "Mar-27",
+      "delivery_month_num": 3,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.34,
+      "price_year_ago_cad_gj": 1.76,
+      "price_month_ago_cad_gj": 1.88
+    },
+    {
+      "delivery_label": "Apr-27",
+      "delivery_month_num": 4,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.77,
+      "price_year_ago_cad_gj": 1.67,
+      "price_month_ago_cad_gj": 1.83
+    },
+    {
+      "delivery_label": "May-27",
+      "delivery_month_num": 5,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.58,
+      "price_year_ago_cad_gj": 1.66,
+      "price_month_ago_cad_gj": 1.78
+    },
+    {
+      "delivery_label": "Jun-27",
+      "delivery_month_num": 6,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.55,
+      "price_year_ago_cad_gj": 1.66,
+      "price_month_ago_cad_gj": 1.81
+    },
+    {
+      "delivery_label": "Jul-27",
+      "delivery_month_num": 7,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.54,
+      "price_year_ago_cad_gj": 1.69,
+      "price_month_ago_cad_gj": 1.81
+    },
+    {
+      "delivery_label": "Aug-27",
+      "delivery_month_num": 8,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.57,
+      "price_year_ago_cad_gj": 1.69,
+      "price_month_ago_cad_gj": 1.81
+    },
+    {
+      "delivery_label": "Sep-27",
+      "delivery_month_num": 9,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.66,
+      "price_year_ago_cad_gj": 1.69,
+      "price_month_ago_cad_gj": 1.82
+    },
+    {
+      "delivery_label": "Oct-27",
+      "delivery_month_num": 10,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.91,
+      "price_year_ago_cad_gj": 1.79,
+      "price_month_ago_cad_gj": 1.86
+    },
+    {
+      "delivery_label": "Nov-27",
+      "delivery_month_num": 11,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.18,
+      "price_year_ago_cad_gj": 2.12,
+      "price_month_ago_cad_gj": 2.14
+    },
+    {
+      "delivery_label": "Dec-27",
+      "delivery_month_num": 12,
+      "delivery_yy": 27,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.5,
+      "price_year_ago_cad_gj": 2.4,
+      "price_month_ago_cad_gj": 2.32
+    },
+    {
+      "delivery_label": "Jan-28",
+      "delivery_month_num": 1,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.64,
+      "price_year_ago_cad_gj": 2.47,
+      "price_month_ago_cad_gj": 2.52
+    },
+    {
+      "delivery_label": "Feb-28",
+      "delivery_month_num": 2,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.63,
+      "price_year_ago_cad_gj": 2.53,
+      "price_month_ago_cad_gj": 2.53
+    },
+    {
+      "delivery_label": "Mar-28",
+      "delivery_month_num": 3,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.16,
+      "price_year_ago_cad_gj": 2.19,
+      "price_month_ago_cad_gj": 2.13
+    },
+    {
+      "delivery_label": "Apr-28",
+      "delivery_month_num": 4,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.52,
+      "price_year_ago_cad_gj": 2.03,
+      "price_month_ago_cad_gj": 2.04
+    },
+    {
+      "delivery_label": "May-28",
+      "delivery_month_num": 5,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.37,
+      "price_year_ago_cad_gj": 1.98,
+      "price_month_ago_cad_gj": 2.01
+    },
+    {
+      "delivery_label": "Jun-28",
+      "delivery_month_num": 6,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.52,
+      "price_year_ago_cad_gj": 2.02,
+      "price_month_ago_cad_gj": 2.06
+    },
+    {
+      "delivery_label": "Jul-28",
+      "delivery_month_num": 7,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.67,
+      "price_year_ago_cad_gj": 2.04,
+      "price_month_ago_cad_gj": 2.08
+    },
+    {
+      "delivery_label": "Aug-28",
+      "delivery_month_num": 8,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.76,
+      "price_year_ago_cad_gj": 1.9,
+      "price_month_ago_cad_gj": 1.92
+    },
+    {
+      "delivery_label": "Sep-28",
+      "delivery_month_num": 9,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.74,
+      "price_year_ago_cad_gj": 1.9,
+      "price_month_ago_cad_gj": 1.91
+    },
+    {
+      "delivery_label": "Oct-28",
+      "delivery_month_num": 10,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.99,
+      "price_year_ago_cad_gj": 2.06,
+      "price_month_ago_cad_gj": 2.06
+    },
+    {
+      "delivery_label": "Nov-28",
+      "delivery_month_num": 11,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.12,
+      "price_year_ago_cad_gj": 2.55,
+      "price_month_ago_cad_gj": 2.56
+    },
+    {
+      "delivery_label": "Dec-28",
+      "delivery_month_num": 12,
+      "delivery_yy": 28,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.44,
+      "price_year_ago_cad_gj": 2.86,
+      "price_month_ago_cad_gj": 2.83
+    },
+    {
+      "delivery_label": "Jan-29",
+      "delivery_month_num": 1,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.65,
+      "price_year_ago_cad_gj": 2.95,
+      "price_month_ago_cad_gj": 2.95
+    },
+    {
+      "delivery_label": "Feb-29",
+      "delivery_month_num": 2,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.65,
+      "price_year_ago_cad_gj": 2.97,
+      "price_month_ago_cad_gj": 2.96
+    },
+    {
+      "delivery_label": "Mar-29",
+      "delivery_month_num": 3,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.93,
+      "price_year_ago_cad_gj": 2.44,
+      "price_month_ago_cad_gj": 2.43
+    },
+    {
+      "delivery_label": "Apr-29",
+      "delivery_month_num": 4,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.54,
+      "price_year_ago_cad_gj": 2.31,
+      "price_month_ago_cad_gj": 2.23
+    },
+    {
+      "delivery_label": "May-29",
+      "delivery_month_num": 5,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.4,
+      "price_year_ago_cad_gj": 2.12,
+      "price_month_ago_cad_gj": 2.16
+    },
+    {
+      "delivery_label": "Jun-29",
+      "delivery_month_num": 6,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.6,
+      "price_year_ago_cad_gj": 2.12,
+      "price_month_ago_cad_gj": 2.22
+    },
+    {
+      "delivery_label": "Jul-29",
+      "delivery_month_num": 7,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.78,
+      "price_year_ago_cad_gj": 2.08,
+      "price_month_ago_cad_gj": 2.07
+    },
+    {
+      "delivery_label": "Aug-29",
+      "delivery_month_num": 8,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.86,
+      "price_year_ago_cad_gj": 2.22,
+      "price_month_ago_cad_gj": 2.16
+    },
+    {
+      "delivery_label": "Sep-29",
+      "delivery_month_num": 9,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.84,
+      "price_year_ago_cad_gj": 2.2,
+      "price_month_ago_cad_gj": 2.15
+    },
+    {
+      "delivery_label": "Oct-29",
+      "delivery_month_num": 10,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.01,
+      "price_year_ago_cad_gj": 2.32,
+      "price_month_ago_cad_gj": 2.26
+    },
+    {
+      "delivery_label": "Nov-29",
+      "delivery_month_num": 11,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.24,
+      "price_year_ago_cad_gj": 2.62,
+      "price_month_ago_cad_gj": 2.56
+    },
+    {
+      "delivery_label": "Dec-29",
+      "delivery_month_num": 12,
+      "delivery_yy": 29,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.62,
+      "price_year_ago_cad_gj": 2.85,
+      "price_month_ago_cad_gj": 2.92
+    },
+    {
+      "delivery_label": "Jan-30",
+      "delivery_month_num": 1,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.76,
+      "price_year_ago_cad_gj": 3.01,
+      "price_month_ago_cad_gj": 2.99
+    },
+    {
+      "delivery_label": "Feb-30",
+      "delivery_month_num": 2,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.64,
+      "price_year_ago_cad_gj": 3.08,
+      "price_month_ago_cad_gj": 3.07
+    },
+    {
+      "delivery_label": "Mar-30",
+      "delivery_month_num": 3,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.99,
+      "price_year_ago_cad_gj": 2.52,
+      "price_month_ago_cad_gj": 2.51
+    },
+    {
+      "delivery_label": "Apr-30",
+      "delivery_month_num": 4,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.68,
+      "price_year_ago_cad_gj": 2.2,
+      "price_month_ago_cad_gj": 2.24
+    },
+    {
+      "delivery_label": "May-30",
+      "delivery_month_num": 5,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.47,
+      "price_year_ago_cad_gj": 2.1,
+      "price_month_ago_cad_gj": 2.15
+    },
+    {
+      "delivery_label": "Jun-30",
+      "delivery_month_num": 6,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.61,
+      "price_year_ago_cad_gj": 2.07,
+      "price_month_ago_cad_gj": 2.12
+    },
+    {
+      "delivery_label": "Jul-30",
+      "delivery_month_num": 7,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.82,
+      "price_year_ago_cad_gj": 2.36,
+      "price_month_ago_cad_gj": 2.42
+    },
+    {
+      "delivery_label": "Aug-30",
+      "delivery_month_num": 8,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.92,
+      "price_year_ago_cad_gj": 2.42,
+      "price_month_ago_cad_gj": 2.49
+    },
+    {
+      "delivery_label": "Sep-30",
+      "delivery_month_num": 9,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 2.86,
+      "price_year_ago_cad_gj": 2.34,
+      "price_month_ago_cad_gj": 2.42
+    },
+    {
+      "delivery_label": "Oct-30",
+      "delivery_month_num": 10,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.1,
+      "price_year_ago_cad_gj": 2.56,
+      "price_month_ago_cad_gj": 2.55
+    },
+    {
+      "delivery_label": "Nov-30",
+      "delivery_month_num": 11,
+      "delivery_yy": 30,
+      "fetched_at": "2026-12-08T11:30:31-06:00",
+      "price_cad_gj": 3.11,
+      "price_year_ago_cad_gj": 2.61,
+      "price_month_ago_cad_gj": 2.62
+    }
+  ]
+}
