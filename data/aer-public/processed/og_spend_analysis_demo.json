@@ -9,7 +9,8 @@
     "maverick_spend_total": 14200.0,
     "maverick_spend_pct": 16.67,
     "calibration_temperature": 1.65,
-    "confidence_threshold": 0.72
+    "confidence_threshold": 0.72,
+    "scorer_backend": "local_bm25_ngram"
   },
   "spend_by_unspsc": {
     "40141600": 37000.0,
@@ -36,61 +37,63 @@
       "predicted_unspsc": "40151500",
       "predicted_title": "Industrial Gas Compressors & Rotating Parts",
       "raw_confidence": 0.9999,
-      "calibrated_confidence": 0.9912,
+      "calibrated_confidence": 0.9945,
       "routing_decision": "STAGE_2_HUMAN_REVIEW",
       "routing_reason": "Unit-price variance -42.2% vs category median",
       "top_candidates": [
         {
           "code": "40151500",
           "title": "Industrial Gas Compressors & Rotating Parts",
-          "probability": 0.9912
+          "probability": 0.9945
         },
         {
-          "code": "40141600",
-          "title": "Severe-Service & Cryogenic Industrial Valves",
-          "probability": 0.0015
+          "code": "41111900",
+          "title": "Process Telemetry, Vibration & Edge Sensors",
+          "probability": 0.0011
         },
         {
-          "code": "24111800",
-          "title": "Heavy-Wall Pressure Vessels & Metallurgy",
-          "probability": 0.0015
+          "code": "78101800",
+          "title": "Heavy Haul Freight & Seasonal Road-Ban Logistics",
+          "probability": 0.001
         }
       ],
       "maverick_spend": false,
-      "price_variance_pct": -42.19
+      "price_variance_pct": -42.19,
+      "scorer_backend": "local_bm25_ngram"
     },
     {
       "tx_id": "PO-1002",
       "facility_id": "ABCS0030001",
       "canonical_vendor": "Ariel Compression",
-      "description": "Compressor crankshaft bearing overhaul kit",
-      "token_count": 5,
+      "description": "Ajax DPC-2802 cylinder liner bearing overhaul",
+      "token_count": 7,
       "total_spend": 6400.0,
       "predicted_unspsc": "40151500",
       "predicted_title": "Industrial Gas Compressors & Rotating Parts",
-      "raw_confidence": 0.979,
-      "calibrated_confidence": 0.8517,
+      "raw_confidence": 0.9808,
+      "calibrated_confidence": 0.8548,
       "routing_decision": "AUTO_CLASSIFY",
       "routing_reason": "Calibrated confidence & policy checks passed",
       "top_candidates": [
         {
           "code": "40151500",
           "title": "Industrial Gas Compressors & Rotating Parts",
-          "probability": 0.8517
+          "probability": 0.8548
         },
         {
           "code": "71121600",
           "title": "Oilfield Compression Maintenance & Field Crew Services",
-          "probability": 0.0629
+          "probability": 0.0559
         },
         {
-          "code": "40141600",
-          "title": "Severe-Service & Cryogenic Industrial Valves",
-          "probability": 0.0171
+          "code": "78101800",
+          "title": "Heavy Haul Freight & Seasonal Road-Ban Logistics",
+          "probability": 0.0191
         }
       ],
       "maverick_spend": false,
-      "price_variance_pct": 0.0
+      "price_variance_pct": 0.0,
+      "scorer_backend": "local_bm25_ngram"
     },
     {
       "tx_id": "PO-1003",
@@ -101,29 +104,30 @@
       "total_spend": 37000.0,
       "predicted_unspsc": "40141600",
       "predicted_title": "Severe-Service & Cryogenic Industrial Valves",
-      "raw_confidence": 0.9989,
-      "calibrated_confidence": 0.9683,
+      "raw_confidence": 1.0,
+      "calibrated_confidence": 0.9971,
       "routing_decision": "STAGE_2_HUMAN_REVIEW",
       "routing_reason": "Spend 37000.00 exceeds Stage-3 catalog cap (25000.00)",
       "top_candidates": [
         {
           "code": "40141600",
           "title": "Severe-Service & Cryogenic Industrial Valves",
-          "probability": 0.9683
+          "probability": 0.9971
         },
         {
-          "code": "40151500",
-          "title": "Industrial Gas Compressors & Rotating Parts",
-          "probability": 0.0053
+          "code": "12161500",
+          "title": "Sour-Gas Treating & Corrosion Inhibitor Chemicals",
+          "probability": 0.0012
         },
         {
           "code": "24111800",
           "title": "Heavy-Wall Pressure Vessels & Metallurgy",
-          "probability": 0.0053
+          "probability": 0.0004
         }
       ],
       "maverick_spend": false,
-      "price_variance_pct": 0.0
+      "price_variance_pct": 0.0,
+      "scorer_backend": "local_bm25_ngram"
     },
     {
       "tx_id": "PO-1004",
@@ -134,29 +138,30 @@
       "total_spend": 14200.0,
       "predicted_unspsc": "71121600",
       "predicted_title": "Oilfield Compression Maintenance & Field Crew Services",
-      "raw_confidence": 0.9984,
-      "calibrated_confidence": 0.9763,
+      "raw_confidence": 0.9983,
+      "calibrated_confidence": 0.9749,
       "routing_decision": "STAGE_2_HUMAN_REVIEW",
       "routing_reason": "Off-MSA maverick purchase requires commercial sign-off",
       "top_candidates": [
         {
           "code": "71121600",
           "title": "Oilfield Compression Maintenance & Field Crew Services",
-          "probability": 0.9763
+          "probability": 0.9749
         },
         {
           "code": "78101800",
           "title": "Heavy Haul Freight & Seasonal Road-Ban Logistics",
-          "probability": 0.0196
+          "probability": 0.0203
         },
         {
           "code": "40151500",
           "title": "Industrial Gas Compressors & Rotating Parts",
-          "probability": 0.0014
+          "probability": 0.0018
         }
       ],
       "maverick_spend": true,
-      "price_variance_pct": 0.0
+      "price_variance_pct": 0.0,
+      "scorer_backend": "local_bm25_ngram"
     },
     {
       "tx_id": "PO-1005",
@@ -179,7 +184,8 @@
         }
       ],
       "maverick_spend": false,
-      "price_variance_pct": 0.0
+      "price_variance_pct": 0.0,
+      "scorer_backend": "exact_unspsc_fast_path"
     },
     {
       "tx_id": "PO-1006",
@@ -190,29 +196,30 @@
       "total_spend": 14500.0,
       "predicted_unspsc": "12161500",
       "predicted_title": "Sour-Gas Treating & Corrosion Inhibitor Chemicals",
-      "raw_confidence": 0.9989,
-      "calibrated_confidence": 0.9683,
+      "raw_confidence": 0.9999,
+      "calibrated_confidence": 0.9939,
       "routing_decision": "AUTO_CLASSIFY",
       "routing_reason": "Calibrated confidence & policy checks passed",
       "top_candidates": [
         {
           "code": "12161500",
           "title": "Sour-Gas Treating & Corrosion Inhibitor Chemicals",
-          "probability": 0.9683
-        },
-        {
-          "code": "40151500",
-          "title": "Industrial Gas Compressors & Rotating Parts",
-          "probability": 0.0053
+          "probability": 0.9939
         },
         {
           "code": "40141600",
           "title": "Severe-Service & Cryogenic Industrial Valves",
-          "probability": 0.0053
+          "probability": 0.0011
+        },
+        {
+          "code": "41111900",
+          "title": "Process Telemetry, Vibration & Edge Sensors",
+          "probability": 0.001
         }
       ],
       "maverick_spend": false,
-      "price_variance_pct": 0.0
+      "price_variance_pct": 0.0,
+      "scorer_backend": "local_bm25_ngram"
     }
   ]
 }

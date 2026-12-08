@@ -12,7 +12,7 @@ Open-source architecture, public-data-anchored supply chain playbooks, and a mul
 | :--- | :--- | :--- |
 | `persona/` | **Active (Built)** | 6-Layer Expert Authority Persona ("The Calgary Convergence Architect"), First-Principles system prompt, Hermes 9-skill manifest (`hermes-skill-stack.yaml`), Myung 10% Seed YAML schema, and OOP validator/compiler (`persona_loader.py`). |
 | `data/aer-public/` | *Planned* | Live ingestors for public Alberta ground truth: `aer.ca` ST102 (Subtype 601 compressors & Subtypes 401–406 gas plants), ST37, ST60/ST60B, `Pipelines_SHP.zip`, Compliance Dashboard, `petrinex.ca` volumetrics, and `open.alberta.ca` spring road-ban lists. |
-| `playbook/` | *Planned* | Jensen-style open-source Calgary O&G Agentic SCM & OT-IT Bridge runnable modules (1:1 Asset-to-ERP schemas, optical-diode DMZ simulators, Stage-2 Maker-Checker MCP demos). |
+| `playbook/` | **Active (Modules 01–04 Built)** | AI-first Calgary O&G SCM & OT-IT Bridge modules: [01 Petrinex Ground-Truth Ingestor](playbook/01-aer-public-ingestor/), [02 Logistics & Metallurgy Constraints](playbook/02-logistics-metallurgy-constraints/), [03 AI Spend Analysis & Calibrated UNSPSC](playbook/03-ai-spend-analysis-taxonomy/) (with `LocalSemanticNGramScorer` + `Stage2FeedbackLedger`), and [04 Unified AI-First MCP Gateway](playbook/04-ai-first-mcp-gateway/). |
 | `episodes/` | *Planned* | *Macross Plus* / *Ghost in the Shell: Innocence* visual storytelling pipeline outputs (LinkedIn flagships, narrated explainers, X threads, GitHub companion briefs). |
 
 ## Open-Source Core vs. Commercial Chokepoint

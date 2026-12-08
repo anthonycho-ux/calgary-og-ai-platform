@@ -1,8 +1,9 @@
-"""Unit tests for Module 03 AI-First O&G Spend Analysis & Calibrated UNSPSC Engine."""
+"""Unit tests for Module 03 AI-First O&G Spend Analysis, Semantic Scorer & Feedback Ledger."""
 
 from __future__ import annotations
 
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -15,13 +16,14 @@ from spend_engine import (  # noqa: E402
     OGSpenAnalysisEngine,
     SpendAnalysisCLI,
     SpendTransaction,
+    Stage2FeedbackLedger,
     SupplierNormalizer,
     TemperatureCalibratedClassifier,
 )
 
 
 class TestOGSpendAnalysisEngine(unittest.TestCase):
-    """Verify supplier normalization, exact-code fast path, calibration, and Stage-2 routing."""
+    """Verify supplier normalization, semantic scorer, calibration, feedback loop, and Stage-2 routing."""
 
     def setUp(self) -> None:
         self.engine = OGSpenAnalysisEngine()
@@ -50,21 +52,53 @@ class TestOGSpendAnalysisEngine(unittest.TestCase):
         self.assertTrue(res["fast_path_exact_match"])
         self.assertEqual(res["calibrated_confidence"], 1.0)
         self.assertEqual(res["predicted_unspsc"], "41111900")
+        self.assertEqual(res["scorer_backend"], "exact_unspsc_fast_path")
 
-    def test_temperature_scaling_reduces_overconfidence_on_ambiguous_text(self) -> None:
-        """Calibrated confidence is strictly <= raw confidence on non-exact text."""
+    def test_semantic_ngram_scorer_handles_part_numbers(self) -> None:
+        """Local semantic BM25/n-gram scorer classifies compressor part codes cleanly."""
         tx = SpendTransaction(
-            tx_id="TX-2",
-            facility_id="ABGP0010402",
-            raw_vendor="Prairie Field Services ULC",
-            description="Compressor valve inspection and crane alignment mobilization",
+            tx_id="TX-AJAX",
+            facility_id="ABCS0030001",
+            raw_vendor="Ariel Compression",
+            description="Ajax DPC-2802 cylinder liner bearing overhaul",
             quantity=1,
-            unit_price=5000.0,
+            unit_price=3200.0,
             on_msa=True,
         )
         res = TemperatureCalibratedClassifier(temperature=1.65).classify(tx)
-        self.assertFalse(res["fast_path_exact_match"])
+        self.assertEqual(res["predicted_unspsc"], "40151500")
+        self.assertEqual(res["scorer_backend"], "local_bm25_ngram")
         self.assertLessEqual(res["calibrated_confidence"], res["raw_confidence"])
+
+    def test_stage2_feedback_ledger_closes_loop_for_future_runs(self) -> None:
+        """Recording a human Stage-2 approval auto-resolves identical descriptions next run."""
+        with tempfile.TemporaryDirectory() as tmp:
+            ledger_path = Path(tmp) / "ledger.json"
+            ledger = Stage2FeedbackLedger(ledger_path)
+            tx = SpendTransaction(
+                tx_id="TX-LOOP",
+                facility_id="ABGP0010402",
+                raw_vendor="Northern Valve & Forge Calgary Ltd.",
+                description="Custom sour-gas choke trim assembly A350 LF2",
+                quantity=1,
+                unit_price=4500.0,
+                on_msa=True,
+            )
+            ledger.record_approval(
+                raw_vendor=tx.raw_vendor,
+                canonical_vendor="Northern Valve & Forge",
+                description=tx.description,
+                approved_unspsc="40141600",
+                approver="A. Cho",
+            )
+            reloaded = Stage2FeedbackLedger(ledger_path)
+            engine = OGSpenAnalysisEngine(feedback_ledger=reloaded)
+            report = engine.analyze_transactions([tx])
+            line = report["classified_lines"][0]
+            self.assertEqual(line["canonical_vendor"], "Northern Valve & Forge")
+            self.assertEqual(line["predicted_unspsc"], "40141600")
+            self.assertEqual(line["routing_decision"], "AUTO_CLASSIFY")
+            self.assertEqual(line["scorer_backend"], "stage2_feedback_ledger")
 
     def test_stage_2_gate_catches_maverick_high_value_and_long_descriptions(self) -> None:
         """Demo suite routes high-value, off-MSA, and long-clause lines to Stage-2 human review."""
