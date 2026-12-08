@@ -1,0 +1,73 @@
+{
+ "source": "Alberta Transportation \u2014 Historical Seasonal Weight Changes (trans-historical-seasonal-weight-changes.pdf, Last Modified 2026-06-08) + Frost/Thaw Contour Map effective 2026-04-06",
+ "source_url": "https://www.transportation.alberta.ca/content/doctype260/production/trans-historical-seasonal-weight-changes.pdf",
+ "validation_date": "2026-12-08",
+ "instrument_note": "These are SEASONAL WEIGHT schedules (weight reductions + permit regime), the standing regime heavy haul lives under \u2014 not the separate hard Road Ban List for specific roads during peak thaw. The repo heuristic conflated the two.",
+ "spring_onset_by_township_band": {
+  "south_t1_35": {
+   "first_hit_doy_min": 61,
+   "median": 64,
+   "max": 82,
+   "per_year": {
+    "2020": 61,
+    "2021": 63,
+    "2022": 73,
+    "2023": 82,
+    "2024": 73,
+    "2025": 62,
+    "2026": 64
+   }
+  },
+  "central_t36_70": {
+   "first_hit_doy_min": 65,
+   "median": 78,
+   "max": 93,
+   "per_year": {
+    "2020": 85,
+    "2021": 67,
+    "2022": 80,
+    "2023": 93,
+    "2024": 77,
+    "2025": 65,
+    "2026": 78
+   }
+  },
+  "north_t71_126": {
+   "first_hit_doy_min": 77,
+   "median": 83,
+   "max": 96,
+   "per_year": {
+    "2021": 77,
+    "2022": 83,
+    "2023": 96,
+    "2024": 91,
+    "2025": 83
+   }
+  },
+  "province_wide": {
+   "median": 97,
+   "min": 95,
+   "max": 103,
+   "note": "spring weights everywhere; post-thaw Jun 16; winter weights resume Nov-Jan"
+  }
+ },
+ "post_thaw_date_all_years": "06-16",
+ "winter_weights_resume_range": "Nov 21 \u2013 Jan 21 (varies by year and township band)",
+ "findings": [
+  "Onset heuristic was CONSERVATIVE-early by ~1-2 weeks for South/Central bands (heuristic Feb 25 / Mar 10 vs observed band first-hit medians ~Mar 5 / ~Mar 20). Safe direction for planning.",
+  "END dates were materially wrong: heuristic ended Apr 30 / May 20 / Jun 5, but post-thaw (Jun 16) does NOT restore unrestricted heavy haul \u2014 summer/fall seasonal weights continue until winter weights resume (~Nov-Dec). Effective unrestricted heavy-haul window is roughly Dec-Mar, not 'bans end in spring'.",
+  "A Nov-Dec turnaround faces the SAME collision as a May turnaround \u2014 the heuristic would have scored it clean. This is the largest model error found.",
+  "Province-wide spring weights arrive Apr 5-7 in normal years (Apr 10-13 in late-thaw years like 2020/2023).",
+  "Ship-by 2027-03-03 for Central band: observed first-hit ranges Mar 6 - Apr 2 across 2020-2026 (median ~Mar 20), i.e. buffer of 3-30 days, median ~17. In early-thaw years (2021, 2025) the margin can be under one week. Conservative planners should target ship-by Feb 20."
+ ],
+ "recommended_window_replacement": {
+  "concept": "Replace ban-window model with seasonal-weight regime: unrestricted heavy haul ~Dec-Mar; permit-required reduced weights Mar-Nov; hard road bans layered on top during peak thaw per open.alberta.ca road ban list.",
+  "per_band_first_hit_typical": {
+   "south_t1_35": "Mar 2-23 (median ~Mar 5)",
+   "central_t36_70": "Mar 6 - Apr 2 (median ~Mar 20)",
+   "north_t71_126": "Mar 18 - Apr 6 (median ~Mar 24)",
+   "province_wide": "Apr 5-7 normal; Apr 10-13 in late-thaw years"
+  },
+  "caveat": "2027 dates unknown until frost-probe readings; GeoMet degree-day model is the forecast upgrade path."
+ }
+}
