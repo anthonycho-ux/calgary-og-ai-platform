@@ -6,6 +6,7 @@ Exposes Modules 01, 02, and 03 as a single agent-callable tool plane over JSON-R
 - evaluate_turnaround_risk
 - classify_and_route_spend
 - record_stage2_approval
+- simulate_operator_pnl
 """
 
 from __future__ import annotations
@@ -97,6 +98,23 @@ class PlaybookMCPGateway:
                 },
             },
         },
+        {
+            "name": "simulate_operator_pnl",
+            "description": "Simulate Status Quo vs. AI-First Stage-2 Operational P&L (CAD EBITDA delta & payback) for an Alberta operator.",
+            "inputSchema": {
+                "type": "object",
+                "required": ["operator_query", "annual_spend_m"],
+                "properties": {
+                    "operator_query": {"type": "string"},
+                    "annual_spend_m": {"type": "number"},
+                    "outage_day_k": {"type": "number", "default": 260.0},
+                    "outage_rate_per_100": {"type": "number", "default": 4.5},
+                    "maverick_pct": {"type": "number", "default": 8.5},
+                    "capture_pct": {"type": "number", "default": 60.0},
+                    "impl_cost_k": {"type": "number", "default": 950.0},
+                },
+            },
+        },
     )
 
     def __init__(
@@ -138,6 +156,8 @@ class PlaybookMCPGateway:
             return self._classify_and_route_spend(arguments.get("transactions", []))
         if name == "record_stage2_approval":
             return self._record_stage2_approval(arguments)
+        if name == "simulate_operator_pnl":
+            return self._simulate_operator_pnl(arguments)
         raise ValueError(f"Unknown MCP tool: {name}")
 
     def _lookup_alberta_facility(self, operator_query: str, limit: int) -> dict[str, Any]:
@@ -200,6 +220,57 @@ class PlaybookMCPGateway:
             approver=str(args["approver"]),
         )
         return {"status": "RECORDED", "ledger_path": str(self.ledger_path), "entry": entry}
+
+    def _simulate_operator_pnl(self, args: dict[str, Any]) -> dict[str, Any]:
+        """Compute deterministic Operational P&L from Petrinex asset counts and ERP parameters."""
+        query = str(args.get("operator_query", "")).strip()
+        fac = self._lookup_alberta_facility(operator_query=query, limit=1)
+        if not fac["matching_operators"]:
+            raise ValueError(f"No Petrinex operator matched query: '{query}'")
+        op = fac["matching_operators"][0]
+        total_assets = int(op["active_wedge_total"])
+
+        spend_m = float(args["annual_spend_m"])
+        outage_day_k = float(args.get("outage_day_k", 260.0))
+        outage_rate = float(args.get("outage_rate_per_100", 4.5))
+        maverick_pct = float(args.get("maverick_pct", 8.5))
+        capture = float(args.get("capture_pct", 60.0)) / 100.0
+        impl_cost = float(args.get("impl_cost_k", 950.0)) * 1000.0
+
+        baseline_outages = (total_assets / 100.0) * outage_rate
+        prevented_outages = baseline_outages * capture
+        base_prod_loss = baseline_outages * 3.0 * (outage_day_k * 1000.0)
+        rev_delta = base_prod_loss * capture
+
+        planned_repair = 30_000.0
+        base_repair = baseline_outages * (planned_repair * 3.2)
+        ai_repair = (baseline_outages - prevented_outages) * (planned_repair * 3.2) + (prevented_outages * planned_repair)
+        repair_delta = base_repair - ai_repair
+
+        spend_dollars = spend_m * 1_000_000.0
+        maverick_delta = spend_dollars * (maverick_pct / 100.0) * (capture * 0.75)
+        logistics_delta = spend_dollars * 0.018 * (capture * 0.65)
+
+        gross_benefit = rev_delta + repair_delta + maverick_delta + logistics_delta
+        net_yr1_ebitda = gross_benefit - impl_cost
+        payback_months = round((impl_cost / gross_benefit) * 12.0, 2) if gross_benefit > 0 else 99.0
+
+        return {
+            "operator_baid": op["operator_baid"],
+            "operator_name": op["operator_name"],
+            "active_compressors_601": op["active_compressors_601"],
+            "active_gas_plants_401_406": op["active_gas_plants_401_406"],
+            "active_wedge_total": total_assets,
+            "prevented_outages_per_yr": round(prevented_outages, 2),
+            "avoided_production_loss_cad": round(rev_delta, 2),
+            "maintenance_repair_delta_cad": round(repair_delta, 2),
+            "maverick_ofs_recovery_cad": round(maverick_delta, 2),
+            "road_ban_clerical_delta_cad": round(logistics_delta, 2),
+            "open_source_license_fee_cad": 0.0,
+            "implementation_cost_cad": round(impl_cost, 2),
+            "net_year1_ebitda_cad": round(net_yr1_ebitda, 2),
+            "payback_months": payback_months,
+        }
 
     def handle_jsonrpc_request(self, request: dict[str, Any]) -> dict[str, Any]:
         """Handle a single MCP JSON-RPC 2.0 request."""
@@ -296,11 +367,15 @@ class GatewayCLI:
                     ]
                 },
             )
+            pnl = gateway.call_tool(
+                "simulate_operator_pnl",
+                {"operator_query": "CANADIAN NATURAL", "annual_spend_m": 320.0, "impl_cost_k": 1200.0},
+            )
             print(
                 f"Gateway Smoke Test OK | OperatorsMatched={len(fac['matching_operators'])} | "
                 f"TurnaroundCollision={risk['road_ban_collision']} ({risk['effective_heavy_haul_ship_by']}) | "
-                f"SpendPredicted={spend['classified_lines'][0]['predicted_unspsc']} "
-                f"({spend['classified_lines'][0]['scorer_backend']})"
+                f"SpendPredicted={spend['classified_lines'][0]['predicted_unspsc']} | "
+                f"CNRL_Yr1_EBITDA=${pnl['net_year1_ebitda_cad']:,.2f} (payback={pnl['payback_months']}mo)"
             )
             return 0
 

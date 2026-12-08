@@ -35,6 +35,7 @@ class TestPlaybookMCPGateway(unittest.TestCase):
                     "evaluate_turnaround_risk",
                     "classify_and_route_spend",
                     "record_stage2_approval",
+                    "simulate_operator_pnl",
                 },
             )
 
@@ -101,6 +102,15 @@ class TestPlaybookMCPGateway(unittest.TestCase):
             self.assertEqual(line["predicted_unspsc"], "40141600")
             self.assertEqual(line["routing_decision"], "AUTO_CLASSIFY")
             self.assertEqual(line["scorer_backend"], "stage2_feedback_ledger")
+
+            pnl = gw.call_tool(
+                "simulate_operator_pnl",
+                {"operator_query": "CANADIAN NATURAL", "annual_spend_m": 320.0, "impl_cost_k": 1200.0},
+            )
+            self.assertEqual(pnl["operator_baid"], "0HE9")
+            self.assertEqual(pnl["active_wedge_total"], 547)
+            self.assertEqual(pnl["open_source_license_fee_cad"], 0.0)
+            self.assertGreater(pnl["net_year1_ebitda_cad"], 15_000_000.0)
 
 
 if __name__ == "__main__":
