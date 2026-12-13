@@ -12,7 +12,7 @@ import yaml
 
 
 class PersonaValidationError(ValueError):
-    """Raised when a persona definition, skill stack, or Myung 10% seed fails validation."""
+    """Raised when a persona definition, skill stack, or human 10% seed fails validation."""
 
 
 @dataclass(frozen=True)
@@ -110,7 +110,7 @@ class HermesSkillStack:
 
 
 class EpisodeSeed:
-    """Encapsulates and validates a Myung 10% human episode seed."""
+    """Encapsulates and validates a human 10% episode seed."""
 
     _STRING_FIELDS: tuple[str, ...] = (
         "episode_id",
@@ -206,7 +206,7 @@ class EpisodeSeed:
         return str(self._raw["episode_id"]).strip()
 
     def render_seed_brief(self, target_format: str) -> str:
-        """Format the validated Myung 10% seed into a structured user prompt brief."""
+        """Format the validated human 10% seed into a structured user prompt brief."""
         anchor_lines = "\n".join(
             f"- [{a.source}] {a.dataset}: {a.purpose}" for a in self.anchors
         )
@@ -242,7 +242,7 @@ class AuthorityPersona:
         self.persona_dir = persona_dir or Path(__file__).resolve().parent
         self.system_prompt = self._read_required_text("system-prompt.md")
         self.voice_bible = self._read_required_text("authority-persona.md")
-        self.schema = self._load_schema("myung-seed-schema.yaml")
+        self.schema = self._load_schema("human-seed-schema.yaml")
         self._validate_six_layers()
 
     def _read_required_text(self, filename: str) -> str:
@@ -318,7 +318,7 @@ class PersonaCLI:
     def build_parser(self) -> argparse.ArgumentParser:
         """Construct the CLI argument parser."""
         parser = argparse.ArgumentParser(
-            description="Validate Myung 10% seeds and compile Authority Persona prompts."
+            description="Validate human 10% seeds and compile Authority Persona prompts."
         )
         parser.add_argument(
             "--seed",

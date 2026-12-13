@@ -88,7 +88,7 @@ class TestAuthorityPersona(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_dir = Path(tmp)
             shutil.copy2(PERSONA_DIR / "system-prompt.md", tmp_dir / "system-prompt.md")
-            shutil.copy2(PERSONA_DIR / "myung-seed-schema.yaml", tmp_dir / "myung-seed-schema.yaml")
+            shutil.copy2(PERSONA_DIR / "human-seed-schema.yaml", tmp_dir / "human-seed-schema.yaml")
             stripped = self.persona.voice_bible.replace(
                 "## Layer 4: Decision Framework", "## Removed Decision Section"
             )
