@@ -1,6 +1,6 @@
 # Weekly Calgary O&G AI Playbook Drop — Delivery Roadmap
 
-Each Monday at **9:00 AM (`America/Edmonton`)**, the automation picks the first unchecked slice below, builds an object-oriented Python module anchored in **verifiable public Alberta data first** (`aer.ca`, `petrinex.ca`, `open.alberta.ca`), passes `unittest` + live CLI verification, and drafts the companion LinkedIn flagship post + *Macross Plus / Ghost in the Shell: Innocence* visual brief in `episodes/` for human review.
+Each Monday at **9:00 AM (`America/Edmonton`)**, the automation picks the first unchecked slice below, builds an object-oriented Python module anchored in **verifiable public Alberta data first** (`aer.ca`, `petrinex.ca`, `open.alberta.ca`), passes `unittest` + live CLI verification, and drafts the companion LinkedIn flagship post + *Ghost in the Shell: Innocence* visual brief in `episodes/` for human review.
 
 ## Weekly Backlog
 

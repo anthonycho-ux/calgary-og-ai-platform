@@ -27,7 +27,7 @@ skills:
   - name: "project-2501"
     skill_file: "project-2501/SKILL.md"
     role: "Ghost/Shell ontology & symbiogenesis lens"
-    when_to_apply: "Frame the human 10% (Myung) vs. automated 90% (Sharon) boundary and Ghost in the Shell visual direction."
+    when_to_apply: "Frame the human 10% vs. automated 90% boundary and Ghost in the Shell: Innocence visual direction."
 
   - name: "no-fabricated-sources"
     skill_file: "no-fabricated-sources/SKILL.md"
@@ -42,7 +42,7 @@ skills:
   - name: "writers-room"
     skill_file: "writers-room/SKILL.md"
     role: "Structured editorial co-authoring workflow"
-    when_to_apply: "Turn validated Myung 10% seeds into calibrated LinkedIn, video, and newsletter episodes."
+    when_to_apply: "Turn validated 10% human seeds into calibrated LinkedIn, video, and newsletter episodes."
 
   - name: "human-voice"
     skill_file: "human-voice/SKILL.md"

@@ -34,6 +34,6 @@ If you're in energy procurement, turnaround planning, or OT digitalization: wher
 - **Falsifiers live in the repo** — the post promises them, the repo carries them. Track-record building starts with predictions that can be graded.
 - **Honest gap disclosed above** — no fake link to the localhost artifact.
 
-## Visual Brief (*Macross Plus* × *Ghost in the Shell: Innocence*)
+## Visual Brief (*Ghost in the Shell: Innocence*)
 
 [VISUAL BRIEF] Unchanged from prior draft — the one-way-glass split remains the right metaphor for this post: amber-side committee stall on the left, cyan-side verified Petrinex telemetry resolving `125,365 facilities → 2,855-asset wedge → Jan 8 PO deadline` on the right.
