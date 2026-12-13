@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-13T08:10:49.102534+00:00",
+  "alberta_baseline_context": {
+    "active_compressors_601": 2409,
+    "active_gas_plants_401_406": 446,
+    "suspended_facilities": 89208,
+    "latest_aeco_spot_cad": null
+  },
+  "total_candidates": 3,
+  "green_build_count": 3,
+  "ranked_opportunities": [
+    {
+      "problem_id": "AB-RADAR-02",
+      "title": "AFE Overrun & Invoice-to-Received Lag Sentinel",
+      "alberta_domain": "Capital Control & ERP/AP Reconciliation",
+      "pain_statement": "Capital AFEs overrun quietly in the lag between field receipt and invoice posting ([Avg Days Invoice to Paid] - [Avg Days Received to Paid]) and unbilled OFS standby disputes.",
+      "current_workaround": "Exporting SAP/Maximo tables to Tableau workbooks and monthly Excel variance meetings",
+      "adjacent_paid_spend": "Big 4 SAP S/4HANA finance transformation & RPA billing retainers",
+      "annual_pain_cad": 1200000.0,
+      "hours_to_fix_per_yr": 320.0,
+      "budget_cycle_fit": "Q4/Q1 CapEx AFE governance & CFO working-capital initiatives",
+      "regulatory_gate": "Zero OT air-gap blocker (pure Level 4/5 IT ledger behind Stage-2 commit gate)",
+      "adverse_selection_note": "Sell to CFO/Controller and AFE Stewards\u2014who are rewarded for early variance capture, not contractors.",
+      "buyer_persona": "CFO / Controller / VP Supply Chain (Calgary Producers & OFS)",
+      "source_urls": [
+        "https://github.com/anthonycho-ux/calgary-og-ai-platform",
+        "https://www.petrinex.gov.ab.ca/"
+      ],
+      "truth_scores": {
+        "painful_frequent": 5,
+        "already_hacking": 5,
+        "will_pay": 4,
+        "reachable": 5
+      },
+      "suggested_module": "playbook/06-og-problem-schemas-for-startups/",
+      "already_in_roadmap": false,
+      "min_truth_score": 4,
+      "avg_truth_score": 4.75,
+      "hourly_value_cad": 3750.0,
+      "composite_radar_score": 94.0,
+      "verdict": "GREEN_BUILD"
+    },
+    {
+      "problem_id": "AB-RADAR-01",
+      "title": "Directive 060 Flare/Methane-to-Work-Order Reconciliation",
+      "alberta_domain": "Methane Compliance & Reliability (AER Directive 060 / ST60)",
+      "pain_statement": "Operators across 2409 compressors and 446 gas plants face strict SOR/2025-280 methane targets and Directive 060 unlit-flare reporting; manual LDAR and PLC-to-cloud drift break compliance audits.",
+      "current_workaround": "Manual LDAR rounds, spreadsheets, and reactive ST60 monthly filings",
+      "adjacent_paid_spend": "CAD $2M-$8M ESG/Methane consulting & SCADA reconciliation tools",
+      "annual_pain_cad": 850000.0,
+      "hours_to_fix_per_yr": 240.0,
+      "budget_cycle_fit": "2026-2027 OpEx compliance & reliability budgets (year-round regulatory gate)",
+      "regulatory_gate": "AER Directive 060 & IEC 62443 optical diode for live SCADA telemetry",
+      "adverse_selection_note": "Buyers (VP Reliability & Compliance) are rewarded for catching leaks early before AER enforcement.",
+      "buyer_persona": "VP Reliability / VP HSE & Regulatory Compliance (Calgary E&P & Midstream)",
+      "source_urls": [
+        "https://www.aer.ca/providing-information/data-and-reports/statistical-reports/st60",
+        "https://www.aer.ca/regulating-development/rules-and-directives/directives/directive-060"
+      ],
+      "truth_scores": {
+        "painful_frequent": 5,
+        "already_hacking": 5,
+        "will_pay": 5,
+        "reachable": 4
+      },
+      "suggested_module": "playbook/07-directive60-methane-workorders/",
+      "already_in_roadmap": false,
+      "min_truth_score": 4,
+      "avg_truth_score": 4.75,
+      "hourly_value_cad": 3541.67,
+      "composite_radar_score": 88.75,
+      "verdict": "GREEN_BUILD"
+    },
+    {
+      "problem_id": "AB-RADAR-03",
+      "title": "Alberta Suspended-Facility (ARO) Township Clustering & Decommissioning Planner",
+      "alberta_domain": "Asset Retirement Obligations & Liability Management",
+      "pain_statement": "Petrinex lists 89208 SUSPENDED facilities in Alberta; operators dispatch abandonment/reclamation crews piecemeal across townships and hit spring road bans.",
+      "current_workaround": "Manual spreadsheet well/facility lists and ad-hoc regional contractor RFPs",
+      "adjacent_paid_spend": "AER Liability Management & environmental decommissioning retainers",
+      "annual_pain_cad": 480000.0,
+      "hours_to_fix_per_yr": 260.0,
+      "budget_cycle_fit": "Annual AER closure spend quotas (seasonal winter/dry-ground windows)",
+      "regulatory_gate": "AER Directive 088 / closure reporting",
+      "adverse_selection_note": "Operators want lower mobilization cost per suspended site; contractors may resist bundled fixed-price campaigns.",
+      "buyer_persona": "Director of Asset Retirement / Closure Planning (Calgary E&P)",
+      "source_urls": [
+        "https://www.petrinex.gov.ab.ca/publicdata/API/Files/AB/Infra/Facility%20Infrastructure/CSV",
+        "https://www.aer.ca/providing-information/data-and-reports/statistical-reports/st37"
+      ],
+      "truth_scores": {
+        "painful_frequent": 4,
+        "already_hacking": 4,
+        "will_pay": 4,
+        "reachable": 4
+      },
+      "suggested_module": "playbook/08-alberta-aro-campaign-planner/",
+      "already_in_roadmap": false,
+      "min_truth_score": 4,
+      "avg_truth_score": 4.0,
+      "hourly_value_cad": 1846.15,
+      "composite_radar_score": 72.8,
+      "verdict": "GREEN_BUILD"
+    }
+  ]
+}
