@@ -173,7 +173,7 @@ class AlbertaProblemRadar:
                     "will_pay": 5,
                     "reachable": 4,
                 },
-                suggested_module="playbook/07-directive60-methane-workorders/",
+                suggested_module="playbook/09-directive60-methane-workorders/",
             ),
             OpportunityCandidate(
                 problem_id="AB-RADAR-02",
@@ -192,7 +192,6 @@ class AlbertaProblemRadar:
                 adverse_selection_note="Sell to CFO/Controller and AFE Stewards—who are rewarded for early variance capture, not contractors.",
                 buyer_persona="CFO / Controller / VP Supply Chain (Calgary Producers & OFS)",
                 source_urls=(
-                    "https://github.com/anthonycho-ux/calgary-og-ai-platform",
                     "https://www.petrinex.gov.ab.ca/",
                 ),
                 truth_scores={
@@ -201,7 +200,7 @@ class AlbertaProblemRadar:
                     "will_pay": 4,
                     "reachable": 5,
                 },
-                suggested_module="playbook/06-og-problem-schemas-for-startups/",
+                suggested_module="playbook/07-field-ticket-afe-3way-match/",
             ),
             OpportunityCandidate(
                 problem_id="AB-RADAR-03",

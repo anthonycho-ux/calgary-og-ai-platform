@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T08:10:49.102534+00:00",
+  "generated_at_utc": "2026-12-22T08:17:13.858075+00:00",
   "alberta_baseline_context": {
     "active_compressors_601": 2409,
     "active_gas_plants_401_406": 446,
@@ -23,7 +23,6 @@
       "adverse_selection_note": "Sell to CFO/Controller and AFE Stewards\u2014who are rewarded for early variance capture, not contractors.",
       "buyer_persona": "CFO / Controller / VP Supply Chain (Calgary Producers & OFS)",
       "source_urls": [
-        "https://github.com/anthonycho-ux/calgary-og-ai-platform",
         "https://www.petrinex.gov.ab.ca/"
       ],
       "truth_scores": {
@@ -32,7 +31,7 @@
         "will_pay": 4,
         "reachable": 5
       },
-      "suggested_module": "playbook/06-og-problem-schemas-for-startups/",
+      "suggested_module": "playbook/07-field-ticket-afe-3way-match/",
       "already_in_roadmap": false,
       "min_truth_score": 4,
       "avg_truth_score": 4.75,
@@ -63,7 +62,7 @@
         "will_pay": 5,
         "reachable": 4
       },
-      "suggested_module": "playbook/07-directive60-methane-workorders/",
+      "suggested_module": "playbook/09-directive60-methane-workorders/",
       "already_in_roadmap": false,
       "min_truth_score": 4,
       "avg_truth_score": 4.75,

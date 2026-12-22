@@ -2,234 +2,360 @@
   "series": "AB-NIT daily spot index (AECO-equivalent), C$/GJ",
   "source": "Gas Alberta public chart JSON (gasalberta.com/actions/charts/default); republishes ICE NGX AB-NIT index values; no explicit open licence \u2014 factual price points, low copyright risk, documented gray area.",
   "endpoint_base": "https://www.gasalberta.com/actions/charts/default",
-  "last_fetched_at": "2026-12-08T11:30:31-06:00",
-  "observation_count": 32,
+  "last_fetched_at": "2026-12-21T06:15:03-06:00",
+  "observation_count": 50,
   "earliest_date": "2026-11-01",
-  "latest_date": "2026-12-02",
+  "latest_date": "2026-12-20",
   "observations": [
     {
       "date": "2026-11-01",
       "daily_index_cad_gj": 1.85,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-02",
       "daily_index_cad_gj": 1.7,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-03",
       "daily_index_cad_gj": 1.62,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-04",
       "daily_index_cad_gj": 1.47,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-05",
       "daily_index_cad_gj": 1.51,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-06",
       "daily_index_cad_gj": 1.7,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-07",
       "daily_index_cad_gj": 1.7,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-08",
       "daily_index_cad_gj": 1.7,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-09",
       "daily_index_cad_gj": 1.9,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-10",
       "daily_index_cad_gj": 1.95,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-11",
       "daily_index_cad_gj": 1.95,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-12",
       "daily_index_cad_gj": 1.82,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-13",
       "daily_index_cad_gj": 1.76,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-14",
       "daily_index_cad_gj": 1.76,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-15",
       "daily_index_cad_gj": 1.76,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-16",
       "daily_index_cad_gj": 1.94,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-17",
       "daily_index_cad_gj": 1.97,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-18",
       "daily_index_cad_gj": 2.0,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-19",
       "daily_index_cad_gj": 2.07,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-20",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-21",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-22",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-23",
       "daily_index_cad_gj": 1.97,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-24",
       "daily_index_cad_gj": 2.01,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-25",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-26",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-27",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-28",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-29",
       "daily_index_cad_gj": 2.04,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-11-30",
       "daily_index_cad_gj": 2.06,
       "monthly_index_cad_gj": 1.75,
       "endpoint": "aeco_ng_prior",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-12-01",
       "daily_index_cad_gj": 1.91,
       "monthly_index_cad_gj": 1.87,
       "endpoint": "aeco_ng_current",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     },
     {
       "date": "2026-12-02",
       "daily_index_cad_gj": 1.92,
       "monthly_index_cad_gj": 1.87,
       "endpoint": "aeco_ng_current",
-      "fetched_at": "2026-12-08T11:30:31-06:00"
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-03",
+      "daily_index_cad_gj": 1.91,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-04",
+      "daily_index_cad_gj": 1.94,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-05",
+      "daily_index_cad_gj": 1.94,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-06",
+      "daily_index_cad_gj": 1.94,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-07",
+      "daily_index_cad_gj": 1.95,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-08",
+      "daily_index_cad_gj": 1.99,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-09",
+      "daily_index_cad_gj": 2.01,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-10",
+      "daily_index_cad_gj": 2.06,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-11",
+      "daily_index_cad_gj": 2.09,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-12",
+      "daily_index_cad_gj": 2.09,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-13",
+      "daily_index_cad_gj": 2.09,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-14",
+      "daily_index_cad_gj": 2.16,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-15",
+      "daily_index_cad_gj": 2.2,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-16",
+      "daily_index_cad_gj": 2.19,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-17",
+      "daily_index_cad_gj": 2.11,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-18",
+      "daily_index_cad_gj": 2.05,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-19",
+      "daily_index_cad_gj": 2.05,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
+    },
+    {
+      "date": "2026-12-20",
+      "daily_index_cad_gj": 2.05,
+      "monthly_index_cad_gj": 1.87,
+      "endpoint": "aeco_ng_current",
+      "fetched_at": "2026-12-21T06:15:03-06:00"
     }
   ]
 }
