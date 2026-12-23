@@ -10,19 +10,19 @@
 
 Did you order in time?
 
-For spring 2027 turnarounds in central Alberta, the answer has been no since last January. The heavy steel — compression trains, sour-service vessels, severe-service valves — had to be on site before the thaw, which meant purchase orders due eleven months ago. Most windows closed quietly, in committees, without a single argument.
+For spring 2027 turnarounds in central Alberta, the answer has been no since last January. Heavy steel, compression trains, sour-service vessels, and severe-service valves had to be on site before the thaw, which meant purchase orders were due eleven months ago. Most windows closed quietly, in committees, without a single argument.
 
-I mapped the problem against real data instead of slideware. Alberta's Petrinex facility registry lists 125,365 facilities; the active rotating wedge — 2,409 compressor stations and 446 gas plants — is where turnaround physics actually lives. Overlaying that wedge against Alberta seasonal weight-restriction regimes (`open.alberta.ca` records + documented township thaw proxies): 69% sits inside road-ban territory, and 121 sour-service facilities carry the harshest metallurgy penalties.
+I mapped the problem against real data instead of slideware. The Petrinex facility registry in Alberta lists 125,365 facilities, and the active rotating wedge of 2,409 compressor stations and 446 gas plants is where turnaround physics actually lives. Overlaying that wedge against Alberta seasonal weight-restriction regimes from open.alberta.ca records and documented township thaw proxies, 69% sits inside road-ban territory, and 121 sour-service facilities carry the harshest metallurgy penalties.
 
-The economics were never the constraint. Using documented outage-cost assumptions and lead-time constants, our internal modeled payback on a single prevented collision runs under nine months across operator scales. Capital wasn't the bottleneck. The signature was.
+The economics were never the constraint. Using documented outage-cost assumptions and lead-time constants, our internal modeled payback on a single prevented collision runs under nine months across operator scales. Capital was not the bottleneck. The signature was.
 
-Here's the part that should bother you: spring 2027 can't be saved — but spring 2028 still can. The longest-lead item in the stack, the packaged compression train, has a latest-viable PO deadline of **January 8, 2027** for a May 2028 turnaround. After that, the physics wins by default again.
+Here is the part that should bother you. Spring 2027 cannot be saved, but spring 2028 still can. The longest-lead item in the stack, the packaged compression train, has a latest-viable PO deadline of **January 8, 2027** for a May 2028 turnaround. After that, the physics wins by default again.
 
-Years ago in Calgary, I watched the same failure mode from the inside — a straightforward data fix stalled for weeks by three executive gatekeepers, then smoothed over with "we are all one team" theater. AI agents don't stall that way. They answer with measured data, flag missing inputs deterministically, and leave an auditable trail. But agents don't sign purchase orders either. That part is still yours.
+Years ago in Calgary, I watched the same failure mode from the inside. A straightforward data fix was stalled for weeks by three executive gatekeepers, then smoothed over with consensus theater. AI agents do not stall that way. They answer with measured data, flag missing inputs deterministically, and leave an auditable trail. Agents do not sign purchase orders either. That part is still yours.
 
-I open-sourced the full playbook — the ingestor, the constraint engine, the P&L simulator, and the falsifiers that would prove this model wrong — on GitHub: github.com/anthonycho-ux/calgary-og-ai-platform
+I open-sourced the full playbook, including the ingestor, the constraint engine, the P&L simulator, and the falsifiers that would prove this model wrong, on GitHub at github.com/anthonycho-ux/calgary-og-ai-platform
 
-If you're a Calgary or Houston turnaround planner, reliability lead, or SCM director and want to stress-test this against your own fleet: send an anonymized SAP PM or Maximo material-master export (equipment IDs + lead times, no pricing needed) and I'll return a custom PO-deadline & road-ban collision audit within 48 hours.
+If you are a Calgary or Houston turnaround planner, reliability lead, or SCM director and want to stress-test this against your own fleet, send an anonymized SAP PM or Maximo material-master export with equipment IDs and lead times, no pricing needed, and I will return a custom PO-deadline and road-ban collision audit within 48 hours.
 
 ---
 
